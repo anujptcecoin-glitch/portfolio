@@ -3,329 +3,595 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anuj Patel portfolio</title>
-<meta name="claude:search" content="Personal portfolio site of a water and sewerage project manager. It opens with a live animated schematic of a river interception programme, then a self-playing career reel with a route chart and a sewer long-section timeline, career charts, project case studies with a funding donut, sewer length bars, a stakeholder map and a reporting streak, a project-cycle matrix, digital tools, skills and education. Styled like an engineering drawing sheet in teal and amber with a light and dark toggle. Also an online CV or showcase site.">
+<title>Anuj Patel · Project Manager, water and wastewater infrastructure</title>
+<meta name="description" content="Civil engineer from IIT Roorkee. Nine years of experience, seven on water supply and sewerage programmes funded by JICA, ADB and AfDB in India and Rwanda. Project Manager for TCE on the Nag River pollution abatement programme, Nagpur.">
+<meta name="theme-color" content="#071319">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Anuj Patel · Project Manager, water and wastewater infrastructure">
+<meta property="og:description" content="IIT Roorkee civil engineer. Water supply and sewerage programmes funded by JICA, ADB and AfDB. Watch the 90-second film.">
+<meta property="og:url" content="https://anujptcecoin-glitch.github.io/portfolio/">
+<meta property="og:image" content="https://anujptcecoin-glitch.github.io/portfolio/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23071319'/%3E%3Cpath d='M32 10c9 11 15 19 15 27a15 15 0 0 1-30 0c0-8 6-16 15-27z' fill='%234CC9DC'/%3E%3Ccircle cx='38' cy='40' r='4' fill='%23F2B24A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>try{var th=localStorage.getItem("ap-theme");if(th)document.documentElement.dataset.theme=th;}catch(e){}</script>
 <style>
-/* Layout idea: an engineering drawing set that moves. Each section is a sheet; water teal carries data, survey amber marks the live point. */
-:root{--paper:#EDF1EE;--sheet:#F8FAF8;--ink:#13272C;--muted:#52666A;--line:#C3CEC9;--water:#0B6B80;--marker:#B56A00;
---display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--body:"IBM Plex Sans",system-ui,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--paper:#0C171B;--sheet:#132228;--ink:#E3ECE8;--muted:#9DB0B2;--line:#2A3F46;--water:#5FC4D8;--marker:#EDB04A}}
-:root[data-theme="dark"]{color-scheme:dark;--paper:#0C171B;--sheet:#132228;--ink:#E3ECE8;--muted:#9DB0B2;--line:#2A3F46;--water:#5FC4D8;--marker:#EDB04A}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--body)}
-a{color:var(--water)}a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--marker);outline-offset:3px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,4.4vw,46px);text-transform:uppercase;letter-spacing:.01em}
-p{margin:0}figure{margin:0}canvas{display:block;width:100%;height:auto}svg{display:block;width:100%;height:auto}
-.tag{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-section{padding:60px 0;border-top:1px solid var(--line);scroll-margin-top:56px}
-.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:28px}
-.chip{font:500 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:6px 8px;border:1px solid var(--line);color:var(--muted)}
-.chip.fund{border-color:var(--marker);color:var(--marker)}
-[data-rv].go{animation:rvin .7s ease both}
-@keyframes rvin{from{opacity:.65;transform:translateY(18px)}}
-@keyframes flow{to{stroke-dashoffset:-26}}
-.draw{stroke-dasharray:1}.go .draw{animation:drawin 1.8s ease both}
-@keyframes drawin{from{stroke-dashoffset:1}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
+:root{--paper:#071319;--sheet:#0D2129;--raise:#12303A;--ink:#E6F0EC;--muted:#8DA5A7;--line:#22404A;--water:#4CC9DC;--marker:#F2B24A;--onwater:#06222A;
+--display:'Barlow Condensed','Arial Narrow',sans-serif;--body:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'IBM Plex Mono',ui-monospace,Consolas,monospace;color-scheme:dark}
+:root[data-theme="light"]{--paper:#EDF1EE;--sheet:#F8FAF8;--raise:#FFFFFF;--ink:#13272C;--muted:#52666A;--line:#C3CEC9;--water:#0B6B80;--marker:#B56A00;--onwater:#F8FAF8;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:.96;text-transform:uppercase;letter-spacing:.005em}
+a{color:inherit}
+img,video,canvas,svg{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.tag{font:500 12.5px/1.5 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--water)}
+.note{font:400 12.5px/1.6 var(--mono);letter-spacing:.04em;color:var(--muted);margin-top:14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:2px solid var(--marker);outline-offset:3px}
+section{padding:104px 0;position:relative}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.sec-head h2{font-size:clamp(40px,6.2vw,86px)}
+.sec-head h2 em{font-style:normal;color:var(--marker)}
+[data-rv]{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+[data-rv].go{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){[data-rv]{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
-<style>
-.top{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;padding-top:11px;padding-bottom:11px}
-.brand{font:700 22px/1 var(--display);letter-spacing:.04em;text-transform:uppercase;color:var(--ink);text-decoration:none}
-.brand span{color:var(--water)}
-.top nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px}
-.top nav a{font:500 12.5px/1.8 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent}
-.top nav a:hover{color:var(--water)}.top nav a.on{color:var(--ink);border-bottom-color:var(--marker)}
-#theme{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
-#theme:hover{background:var(--ink);color:var(--paper)}
-#bar{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:var(--water)}
-</style>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#top">Anuj <span>Patel</span></a>
-    <nav aria-label="Sections">
-      <a href="#video">Video</a>
-      <a href="#reel">Reel</a>
-      <a href="#numbers">Numbers</a>
-      <a href="#projects">Projects</a>
-      <a href="#range">Range</a>
-      <a href="#tools">Tools</a>
-      <a href="#background">Background</a>
-      <a href="#fitness" id="fit-link" hidden>Fitness</a>
-      <a href="#contact">Contact</a>
-      <button type="button" id="theme" aria-label="Switch between light and dark">Light / Dark</button>
-    </nav>
-  </div>
-  <div id="bar" aria-hidden="true"></div>
-</header>
+/* header */
+.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 86%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:22px;height:60px}
+.brand{font:600 22px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.brand i{font-style:normal;color:var(--marker)}
+.top nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none;position:relative;min-width:0}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--muted);padding:9px 10px;white-space:nowrap;border-bottom:2px solid transparent}
+.top nav a:hover{color:var(--ink)}.top nav a.on{color:var(--ink);border-color:var(--marker)}
+#theme{background:none;border:1px solid var(--line);color:var(--ink);font:500 11px/1 var(--mono);letter-spacing:.1em;padding:9px 11px;cursor:pointer;text-transform:uppercase;white-space:nowrap}
+#theme:hover{border-color:var(--water)}
+#bar{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--marker)}
 
-<style>
-.hero{padding:44px 0 44px;border-top:0}
-.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:36px;align-items:center}
-.hero-grid>*{min-width:0}
-.hero h1{font-size:clamp(40px,5.5vw,72px);font-weight:700;text-transform:uppercase;margin-top:14px}
+/* hero */
+.hero{padding:56px 0 40px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px;align-items:center}
+.hero h1{font-size:clamp(40px,4.2vw,70px);margin-top:18px}
 .hero h1 em{font-style:normal;color:var(--water)}
-.hero .lede{max-width:58ch;margin-top:20px;font-size:18px;color:var(--muted)}
-.hero .lede strong{color:var(--ink);font-weight:600}
-.creds{display:grid;grid-template-columns:repeat(2,1fr);margin-top:26px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.creds div{padding:10px 14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--sheet)}
-.creds b{display:block;font:600 19px/1.2 var(--display);text-transform:uppercase;letter-spacing:.02em}
-.creds span{font-size:13px;color:var(--muted)}
-.sysbox{border:1px solid var(--ink);background:var(--sheet);box-shadow:8px 8px 0 var(--line)}
-.sysbox canvas{aspect-ratio:600/440}
-.sysbar{display:flex;flex-wrap:wrap;border-top:1px solid var(--ink)}
-.sysbar span{flex:1;padding:9px 12px;font:500 11px/1.3 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);border-right:1px solid var(--line);transition:background .4s,color .4s}
-.sysbar span:last-child{border-right:0}
-.sysbar span.on{background:var(--ink);color:var(--paper)}
-.syscap{margin-top:16px;font-size:14px;color:var(--muted);min-height:2.9em}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:var(--sheet);margin-top:36px}
-.stats div{padding:16px 18px;border-right:1px solid var(--line)}
-.stats div:last-child{border-right:0}
-.stats b{display:block;font:700 40px/1 var(--display);font-variant-numeric:tabular-nums}
-.stats span{font-size:13px;color:var(--muted)}
-@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
-@media (max-width:680px){.stats{grid-template-columns:repeat(2,1fr)}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
-</style>
-<section class="hero" id="top">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <p class="tag">Project Manager · Tata Consulting Engineers · Nagpur, India</p>
-        <h1>I manage the programmes that keep city <em>rivers clean</em> and taps running.</h1>
-        <p class="lede"><strong>Civil engineer from IIT Roorkee</strong>, nine years in, seven of them on water supply and sewerage programmes funded by JICA, ADB and AfDB in India and Rwanda. I run the Nag River pollution abatement programme for TCE and build the digital tools my teams report with.</p>
-        <div class="creds">
-          <div><b>IIT Roorkee</b><span>B.Tech Civil Engineering, 2017</span></div>
-          <div><b>IIM Nagpur</b><span>Executive MBA, class of 2027</span></div>
-          <div><b>Tata Consulting Engineers</b><span>Manager, with TCE since 2019</span></div>
-          <div><b>IWA Congress 2023</b><span>Presenter, Kigali</span></div>
-        </div>
-      </div>
-      <div>
-        <div class="sysbox">
-          <canvas id="sys" role="img" aria-label="Animated schematic. First, city drains carry sewage into a river. Then an interceptor sewer is laid along the bank. Finally the flows reach a treatment plant and clean water returns to the river."></canvas>
-          <div class="sysbar" id="sysbar"><span>01 Before</span><span>02 Intercept</span><span>03 Treat and return</span></div>
-        </div>
-        <p class="syscap" id="syscap">What a river pollution abatement programme does, drawn live. Schematic only, not a map of any project.</p>
-      </div>
-    </div>
-    <div class="stats">
-      <div><b>9</b><span>years of experience</span></div>
-      <div><b>3</b><span>lenders: JICA, ADB, AfDB</span></div>
-      <div><b>2</b><span>countries: India, Rwanda</span></div>
-      <div><b>₹1,927 Cr</b><span>programme in delivery</span></div>
-    </div>
-  </div>
-</section>
+.lede{margin-top:22px;font-size:18.5px;color:var(--muted);max-width:56ch}
+.lede strong{color:var(--ink);font-weight:600}
+.creds{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.plq{border:1.5px solid color-mix(in srgb,var(--water) 60%,transparent);padding:11px 18px 12px;background:color-mix(in srgb,var(--raise) 70%,transparent);position:relative}
+.plq::before{content:"";position:absolute;left:-1.5px;top:-1.5px;width:12px;height:12px;border-left:3px solid var(--marker);border-top:3px solid var(--marker)}
+.plq b{display:block;font:700 34px/1 var(--display);letter-spacing:.03em;text-transform:uppercase}
+.plq span{display:block;font:400 11.5px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:500 13px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:15px 20px;border:1px solid var(--ink);color:var(--ink);transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.pri{background:var(--marker);border-color:var(--marker);color:#1B1203}
+.btn.pri:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.twin{position:relative;min-width:0}
+.twin canvas{width:100%;aspect-ratio:1200/900;cursor:grab;touch-action:pan-y}
+.twin canvas:active{cursor:grabbing}
+.steps{display:flex;gap:8px;flex-wrap:wrap}
+.steps button{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:10px 12px;border:1px solid var(--line);background:color-mix(in srgb,var(--paper) 70%,transparent);color:var(--muted);cursor:pointer}
+.steps button:hover{color:var(--ink);border-color:var(--muted)}
+.steps button.on{background:var(--marker);border-color:var(--marker);color:#1B1203}
+#twin-cap{margin-top:12px;min-height:3.1em;font-size:16px;color:var(--ink);max-width:60ch}
+.statrow{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:44px}
+.statrow div{padding:22px 18px 20px;border-left:1px solid var(--line)}
+.statrow div:first-child{border-left:0;padding-left:0}
+.statrow b{display:block;font:700 clamp(40px,5vw,68px)/1 var(--display);font-variant-numeric:tabular-nums}
+.statrow b small{font-size:.42em;color:var(--muted);margin-left:6px;letter-spacing:.04em}
+.statrow div>span{display:block;font:400 12px/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.mq{overflow:hidden;border-bottom:1px solid var(--line);padding:14px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq ul{display:flex;gap:44px;list-style:none;margin:0;padding:0;width:max-content;animation:mq 46s linear infinite}
+.mq li{font:600 20px/1 var(--display);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.mq li small{font:400 10.5px/1 var(--mono);letter-spacing:.14em;color:var(--marker);margin-left:9px}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mq ul{animation:none}}
 
-<style>
-.marq{padding:0;overflow:hidden;background:var(--sheet)}
-.marq .run{display:flex;width:max-content;animation:marq 38s linear infinite}
-.marq:hover .run{animation-play-state:paused}
-.marq ul{display:flex;list-style:none;margin:0;padding:14px 0;gap:0}
-.marq li{font:600 22px/1 var(--display);text-transform:uppercase;letter-spacing:.06em;padding:0 26px;white-space:nowrap;border-right:1px solid var(--line)}
-.marq li small{font:500 10px/1 var(--mono);letter-spacing:.1em;color:var(--marker);margin-left:8px}
-@keyframes marq{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.marq{overflow-x:auto}}
-</style>
-<section class="marq" aria-label="Clients and lenders worked with">
-  <div class="run">
-    <ul>
-      <li>JICA<small>LENDER</small></li><li>Asian Development Bank<small>LENDER</small></li><li>African Development Bank<small>LENDER</small></li><li>Nagpur Municipal Corporation<small>CLIENT</small></li><li>NRCD, Ministry of Jal Shakti<small>CLIENT</small></li><li>WASAC Rwanda<small>CLIENT</small></li><li>PHED West Bengal<small>CLIENT</small></li><li>TNUIFSL<small>CLIENT</small></li><li>DRDO<small>CLIENT</small></li>
-    </ul>
-    <ul aria-hidden="true">
-      <li>JICA<small>LENDER</small></li><li>Asian Development Bank<small>LENDER</small></li><li>African Development Bank<small>LENDER</small></li><li>Nagpur Municipal Corporation<small>CLIENT</small></li><li>NRCD, Ministry of Jal Shakti<small>CLIENT</small></li><li>WASAC Rwanda<small>CLIENT</small></li><li>PHED West Bengal<small>CLIENT</small></li><li>TNUIFSL<small>CLIENT</small></li><li>DRDO<small>CLIENT</small></li>
-    </ul>
-  </div>
-</section>
+/* film */
+.film-grid{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:26px;align-items:start}
+.player{border:1px solid var(--line);background:#000;position:relative}
+.player::before,.player::after{content:"";position:absolute;width:18px;height:18px;border:3px solid var(--marker);z-index:2;pointer-events:none}
+.player::before{left:-2px;top:-2px;border-right:0;border-bottom:0}.player::after{right:-2px;bottom:-2px;border-left:0;border-top:0}
+.player video{width:100%;aspect-ratio:16/9;background:#071319}
+.chapters{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.chapters button{display:flex;gap:14px;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);padding:13px 4px;cursor:pointer;font:600 22px/1.1 var(--display);letter-spacing:.03em;text-transform:uppercase}
+.chapters button span{font:400 12px/1 var(--mono);color:var(--muted);letter-spacing:.06em;width:44px;flex:none}
+.chapters button:hover,.chapters button.on{color:var(--marker)}
+.chapters button.on span{color:var(--marker)}
 
-<style>
-.now{padding:0;background:var(--ink);color:var(--paper);border-top:0}
-.now .wrap{display:grid;grid-template-columns:auto repeat(3,1fr)}
-.now .wrap>*{padding:16px 18px;border-right:1px solid color-mix(in srgb,var(--paper) 22%,transparent);min-width:0}
-.now .wrap>*:last-child{border-right:0}
-.now .lab{display:flex;align-items:center;gap:10px;font:700 22px/1 var(--display);text-transform:uppercase;letter-spacing:.06em;padding-left:0}
-.pulse{width:10px;height:10px;border-radius:50%;background:var(--marker);animation:pulse 1.8s ease-out infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--marker) 70%,transparent)}100%{box-shadow:0 0 0 12px transparent}}
-.now b{display:block;font:500 11px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;opacity:.7}
-.now span{font-size:15px}
-@media (max-width:820px){.now .wrap{grid-template-columns:1fr}.now .wrap>*{border-right:0;border-bottom:1px solid color-mix(in srgb,var(--paper) 22%,transparent);padding-left:0}}
-</style>
-<section class="now" aria-label="Current work">
-  <div class="wrap">
-    <div class="lab"><i class="pulse"></i>Now</div>
-    <div><b>Delivering</b><span>Nag River programme with NMC, NRCD and JICA</span></div>
-    <div><b>Studying</b><span>Executive MBA at IIM Nagpur, 2025 to 2027</span></div>
-    <div><b>Building</b><span>Reporting dashboards, 3D plant models and progress films</span></div>
-  </div>
-</section>
+/* cards and facts */
+.card{border:1px solid var(--line);background:var(--sheet);padding:26px;min-width:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:7px 9px;border:1px solid var(--line);color:var(--muted)}
+.chip.fund{background:var(--marker);border-color:var(--marker);color:#1B1203}
+.card h3{font-size:34px;margin-bottom:12px}
+.card p{color:var(--muted)}
+.card ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+.card li{padding-left:18px;position:relative;color:var(--muted);font-size:16px}
+.card li::before{content:"";position:absolute;left:0;top:.72em;width:9px;height:1.5px;background:var(--marker)}
+.nag-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:34px;align-items:start}
+.nag-txt h3{font-size:clamp(30px,3.4vw,46px);margin-bottom:14px}
+.nag-txt p{color:var(--muted);font-size:18px}
+.nag-txt ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:9px}
+.nag-txt li{padding-left:20px;position:relative}
+.nag-txt li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:1.5px;background:var(--marker)}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.facts div{padding:20px 20px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--sheet)}
+.facts b{display:block;font:700 clamp(36px,4.2vw,58px)/1 var(--display);font-variant-numeric:tabular-nums;color:var(--ink)}
+.facts div:nth-child(1) b,.facts div:nth-child(6) b{color:var(--water)}
+.facts div>span{display:block;font:400 12px/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.viz3{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,.85fr);gap:22px;margin-top:30px}
+.viz3 figure{border:1px solid var(--line);background:var(--sheet);padding:22px;min-width:0}
+.viz3 h4{font:600 21px/1.1 var(--display);text-transform:uppercase;letter-spacing:.03em;margin-bottom:16px}
+.viz3 figcaption{font-size:14px;color:var(--muted);margin-top:14px}
+.pk{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.pk li{display:grid;grid-template-columns:54px 1fr;gap:8px;padding:9px 0;border-top:1px solid var(--line);font-size:15px;align-items:baseline}
+.pk li:first-child{border-top:0;padding-top:0}
+.pk li b{font:500 12px/1 var(--mono);letter-spacing:.08em;color:var(--marker)}
+.smap svg{width:100%}
+.smap .sp{stroke:var(--line);stroke-width:1.2}
+.smap .nd{fill:var(--paper);stroke:var(--muted);stroke-width:1}
+.smap .hub{fill:var(--water);stroke:var(--water)}
+.smap .t1{font:600 18px var(--display);fill:var(--ink);text-anchor:middle;letter-spacing:.03em;text-transform:uppercase}
+.smap .t2{font:10.5px var(--mono);fill:var(--muted);text-anchor:middle;letter-spacing:.04em}
+.smap .ht{fill:var(--onwater)}
+.dots{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;max-width:340px}
+.dots span{aspect-ratio:1;border-radius:50%;background:var(--water)}
+.dots span.q{background:var(--marker)}
+.go .dots span{animation:pop .45s ease both;animation-delay:calc(var(--i)*45ms)}
+@keyframes pop{from{transform:scale(0);opacity:0}}
+.streak b{font:700 44px/1 var(--display);color:var(--water)}
 
-<style>
-.vid-box{border:1px solid var(--ink);background:var(--sheet);box-shadow:8px 8px 0 var(--line)}
-.vid-box video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#07161F}
-</style>
-<section id="video">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Introduction in 70 seconds</h2>
-      <p class="tag">Video · 70 seconds · the journey, the work and the digital tools</p>
-    </div>
-    <div class="vid-box">
-      <video controls preload="metadata" playsinline poster="anuj-patel-intro-poster.jpg?v=2">
-        <source src="anuj-patel-intro.mp4?v=2" type="video/mp4">
-        Your browser cannot play this video. <a href="anuj-patel-intro.mp4?v=2">Download it here</a>.
-      </video>
-    </div>
-    <p class="note">Captions are on screen, so it also works with the sound off.</p>
-  </div>
-</section>
+/* work */
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.mini{border:1px solid var(--line);background:var(--paper);padding:8px 10px;margin-bottom:14px}
+.mini .pipe{fill:none;stroke:var(--water);stroke-width:2.5;stroke-dasharray:6 6;animation:flow 1.5s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.mini .nd{fill:var(--sheet);stroke:var(--ink);stroke-width:1.3}
+.mini .lb{font:9px var(--mono);fill:var(--muted);text-anchor:middle;letter-spacing:.05em}
+.mini .wl{fill:var(--water);opacity:.75;transform-box:fill-box;transform-origin:bottom;animation:lvl 5s ease-in-out infinite}
+.mini .wl.b2{animation-delay:-1.7s}.mini .wl.b3{animation-delay:-3.1s}
+@keyframes lvl{0%,100%{transform:scaleY(.45)}50%{transform:scaleY(1)}}
+.mini .sp{fill:none;stroke:var(--marker);stroke-width:1.8}
+.mini .live{fill:var(--marker);animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:.15}}
+.mini .tree{fill:none;stroke:var(--water);stroke-width:2}
+@media (prefers-reduced-motion:reduce){.mini .pipe,.mini .wl,.mini .live{animation:none}}
 
-<style>
-.stage{display:grid;grid-template-columns:1.1fr .9fr;border:1px solid var(--ink);background:var(--sheet)}
-.stage>*{min-width:0}
-.scene{padding:26px 28px;display:flex;flex-direction:column;gap:12px;border-right:1px solid var(--line)}
-.scene.in>*{animation:rise .5s ease both}
-.scene.in>*:nth-child(2){animation-delay:.06s}.scene.in>*:nth-child(3){animation-delay:.12s}.scene.in>*:nth-child(4){animation-delay:.18s}.scene.in>*:nth-child(5){animation-delay:.24s}
-@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.scene .row1{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
-.scene h3{font-size:clamp(30px,4vw,44px);text-transform:uppercase}
-.scene .role{font-weight:600}
-.scene .big{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.scene .big b{font:700 clamp(44px,6vw,68px)/1 var(--display);color:var(--water);font-variant-numeric:tabular-nums}
-.scene .big span{color:var(--muted);font-size:14px}
-.scene ul{margin:0;padding-left:18px;display:grid;gap:5px;min-height:6.6em}
-.routebox canvas{aspect-ratio:520/380}
-.reelbar{display:flex;align-items:center;gap:14px;padding:10px 14px;border:1px solid var(--ink);border-top:0;background:var(--sheet)}
-.reelbar button{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:9px 14px;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer;min-width:84px}
-.reelbar button:hover{background:var(--water);border-color:var(--water)}
-.reelbar .cnt{font:500 13px/1 var(--mono);color:var(--muted);font-variant-numeric:tabular-nums}
-.reelbar .track{flex:1;height:4px;background:var(--line);position:relative}
-.reelbar .track i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--water)}
-.profile-box{border:1px solid var(--ink);border-top:0;background:var(--sheet);overflow-x:auto}
-.profile-box svg{min-width:780px}
-.ls-ground,.ls-pipe{fill:none;stroke:var(--ink);stroke-width:1.5}
-.ls-flow{fill:none;stroke:var(--water);stroke-width:5;stroke-dasharray:14 12;opacity:.55;animation:flow 2.4s linear infinite}
-.mh{cursor:pointer}
-.mh rect{fill:var(--sheet);stroke:var(--ink);stroke-width:1.5;transition:fill .3s}
-.mh .ls-when{font:500 11px var(--mono);fill:var(--muted);letter-spacing:.06em}
-.mh .ls-what{font:600 17px var(--display);fill:var(--ink);letter-spacing:.02em}
-.mh .ls-leader{stroke:var(--muted);stroke-width:1;stroke-dasharray:2 3}
-.mh .ls-dot{fill:var(--muted)}
-.mh.on rect{fill:var(--water)}.mh.on .ls-when{fill:var(--marker)}.mh.on .ls-what{fill:var(--water)}.mh.on .ls-leader{stroke:var(--marker)}.mh.on .ls-dot{fill:var(--marker)}
-.mh:hover .ls-what{fill:var(--water)}
-.ls-datum{stroke:var(--line);stroke-width:1}
-.ls-yr{font:11px var(--mono);fill:var(--muted);text-anchor:middle}
-#mk{fill:var(--marker);stroke:var(--sheet);stroke-width:2}
-.note{margin-top:10px;font-size:13px;color:var(--muted)}
-@media (max-width:820px){.stage{grid-template-columns:1fr}.scene{border-right:0;border-bottom:1px solid var(--line)}}
-</style>
-<section id="reel">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Career reel</h2>
-      <p class="tag">Sheet 01 / 08 · plays by itself · click a manhole to jump</p>
-    </div>
-    <div class="stage">
-      <div class="scene" id="scene" aria-live="polite">
-        <div class="row1"><span class="chip" id="sc-when">Jul 2017 to Jul 2019</span><span class="chip" id="sc-place">Gurugram, India</span><span class="chip fund" id="sc-fund" hidden></span></div>
-        <h3 id="sc-title">Ridobiko</h3>
-        <p class="role" id="sc-role">Digital Marketing Head</p>
-        <div class="big"><b id="sc-big">2 yrs</b><span id="sc-biglab">inside a startup, learning data and the web</span></div>
-        <ul id="sc-list"><li>Led SEO, social media, campaigns and web analytics for a bike-rental startup.</li><li>Picked up the habit that stayed: if a tool is missing, build it.</li></ul>
-      </div>
-      <div class="routebox">
-        <canvas id="route" role="img" aria-label="Route chart of where the work has been: Roorkee, Gurugram, Kolkata, Madurai, Kigali and Nagpur, joined by arcs in career order."></canvas>
-      </div>
-    </div>
-    <div class="reelbar">
-      <button type="button" id="playbtn">Pause</button>
-      <span class="cnt" id="sc-n">01 / 05</span>
-      <div class="track" aria-hidden="true"><i id="prog"></i></div>
-    </div>
-    <div class="profile-box">
-      <svg viewBox="0 0 1000 270" aria-label="Career timeline drawn as a sewer long-section. Each manhole is a career stage.">
-        <path class="ls-ground" d="M40 92 C150 84 230 98 330 90 S520 82 640 92 S860 86 965 92"/>
-        <g stroke="var(--line)" stroke-width="1"><path d="M120 94l-8 10M180 95l-8 10M240 96l-8 10M360 93l-8 10M420 92l-8 10M480 91l-8 10M690 95l-8 10M800 94l-8 10M860 93l-8 10M920 94l-8 10"/></g>
-        <path class="ls-pipe" d="M70 150L940 193.5M70 166L940 209.5"/>
-        <path class="ls-flow" d="M70 158L940 201.5"/>
-        <line class="ls-datum" x1="40" y1="232" x2="965" y2="232"/>
-        <g class="ls-yr">
-          <path d="M116 228v8M207 228v8M299 228v8M390 228v8M482 228v8M573 228v8M665 228v8M756 228v8M848 228v8" stroke="var(--line)"/>
-          <text x="116" y="250">2018</text><text x="207" y="250">2019</text><text x="299" y="250">2020</text><text x="390" y="250">2021</text><text x="482" y="250">2022</text><text x="573" y="250">2023</text><text x="665" y="250">2024</text><text x="756" y="250">2025</text><text x="848" y="250">2026</text>
-        </g>
-        <g class="mh on" data-k="0" tabindex="0" role="button" aria-label="2017, Ridobiko, Gurugram">
-          <line class="ls-leader" x1="70" y1="52" x2="70" y2="89"/><circle class="ls-dot" cx="70" cy="89" r="3"/><rect x="63" y="89" width="14" height="62"/>
-          <text class="ls-when" x="70" y="26">JUL 2017 · GURUGRAM</text><text class="ls-what" x="70" y="45">Ridobiko</text>
-        </g>
-        <g class="mh" data-k="1" tabindex="0" role="button" aria-label="2019, Smart Water Management, Kolkata">
-          <line class="ls-leader" x1="291" y1="52" x2="291" y2="91"/><circle class="ls-dot" cx="291" cy="91" r="3"/><rect x="284" y="91" width="14" height="71"/>
-          <text class="ls-when" x="291" y="26">DEC 2019 · KOLKATA</text><text class="ls-what" x="291" y="45">Smart water</text>
-        </g>
-        <g class="mh" data-k="2" tabindex="0" role="button" aria-label="2022, design work for Madurai and DRDO">
-          <line class="ls-leader" x1="566" y1="52" x2="566" y2="86"/><circle class="ls-dot" cx="566" cy="86" r="3"/><rect x="559" y="86" width="14" height="89"/>
-          <text class="ls-when" x="566" y="26" text-anchor="end">DEC 2022</text><text class="ls-what" x="566" y="45" text-anchor="end">Madurai, DRDO</text>
-        </g>
-        <g class="mh" data-k="3" tabindex="0" role="button" aria-label="2023, Rwanda">
-          <line class="ls-leader" x1="628" y1="56" x2="628" y2="90"/><circle class="ls-dot" cx="628" cy="90" r="3"/><rect x="621" y="90" width="14" height="88"/>
-          <text class="ls-when" x="636" y="62">AUG 2023</text><text class="ls-what" x="636" y="80">Rwanda</text>
-        </g>
-        <g class="mh" data-k="4" tabindex="0" role="button" aria-label="2024, Nag River, Nagpur">
-          <line class="ls-leader" x1="741" y1="52" x2="741" y2="90"/><circle class="ls-dot" cx="741" cy="90" r="3"/><rect x="734" y="90" width="14" height="94"/>
-          <text class="ls-when" x="741" y="26">NOV 2024 · NAGPUR</text><text class="ls-what" x="741" y="45">Nag River</text>
-        </g>
-        <circle id="mk" cx="70" cy="158" r="6"/>
-      </svg>
-    </div>
-    <p class="note">Chainage is calendar year, flow runs left to right. With Tata Consulting Engineers since December 2019: consultant until June 2022, on rolls since July 2022, promoted from Assistant Manager to Manager.</p>
-  </div>
-</section>
+/* journey */
+.jr{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:0;border:1px solid var(--line);background:var(--sheet)}
+.jr-map{position:relative;min-width:0;border-right:1px solid var(--line);background:var(--paper)}
+.jr-map canvas{width:100%;aspect-ratio:16/10.5}
+.jr-card{padding:28px;display:flex;flex-direction:column;min-width:0}
+.jr-card .when{font:500 12.5px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--marker)}
+.jr-card h3{font-size:clamp(30px,3.2vw,44px);margin:10px 0 6px}
+.jr-card .role{font-weight:500}
+.jr-card .big{font:700 64px/1 var(--display);color:var(--water);margin-top:18px}
+.jr-card .lab{font:400 12px/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.jr-card ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:7px;color:var(--muted);font-size:15.5px}
+.jr-card li{padding-left:18px;position:relative}
+.jr-card li::before{content:"";position:absolute;left:0;top:.72em;width:9px;height:1.5px;background:var(--marker)}
+.jr-nav{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);border-top:0;position:relative}
+.jr-nav button{background:var(--sheet);border:0;border-left:1px solid var(--line);color:var(--muted);padding:14px 12px;text-align:left;cursor:pointer;font:600 19px/1.1 var(--display);text-transform:uppercase;letter-spacing:.03em;position:relative}
+.jr-nav button:first-child{border-left:0}
+.jr-nav button small{display:block;font:400 11px/1.4 var(--mono);letter-spacing:.08em;margin-bottom:5px}
+.jr-nav button.on{color:var(--ink);background:var(--raise)}
+.jr-nav button.on::after{content:"";position:absolute;left:0;top:0;height:3px;width:var(--p,100%);background:var(--marker)}
+.jr-nav button:hover{color:var(--ink)}
+.tbars{margin-top:34px;display:grid;gap:10px;max-width:760px}
+.tbars .b{display:grid;grid-template-columns:190px 1fr 50px;gap:14px;align-items:center}
+.tbars .b span{font:600 19px/1 var(--display);text-transform:uppercase;letter-spacing:.03em}
+.tbars .b span small{font:400 10.5px/1 var(--mono);letter-spacing:.1em;color:var(--muted);margin-left:8px}
+.tbars .rail{height:10px;background:color-mix(in srgb,var(--line) 70%,transparent)}
+.tbars .rail i{display:block;height:100%;width:var(--w);background:var(--water);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+[data-rv]:not(.go) .tbars .rail i{transform:scaleX(0)}
+.tbars .live .rail i{background:var(--marker)}
+.tbars em{font:600 24px/1 var(--display);font-style:normal;font-variant-numeric:tabular-nums;text-align:right}
 
-<style>
-.num-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.num-grid>*{min-width:0}
-.panel{border:1px solid var(--ink);background:var(--sheet)}
-.panel-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:10px 14px;border-bottom:1px solid var(--line)}
-.panel-head b{font:600 18px/1.2 var(--display);text-transform:uppercase;letter-spacing:.03em}
-.panel-body{padding:18px 16px}
-.bars{display:grid;gap:12px}
-.b{display:grid;grid-template-columns:minmax(96px,150px) 1fr 58px;gap:12px;align-items:center}
-.b span{font:600 16px/1.15 var(--display);text-transform:uppercase;letter-spacing:.02em}
-.b span small{display:block;font:500 10px/1.5 var(--mono);color:var(--marker);letter-spacing:.08em}
-.b .rail{height:16px;background:color-mix(in srgb,var(--line) 55%,transparent)}
-.b i{display:block;height:100%;width:var(--w);background:var(--water)}
-.b.live i{background:var(--marker)}
-.b em{font:500 13px/1 var(--mono);font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
-.go .b i{animation:grow 1.2s cubic-bezier(.2,.7,.2,1) both}
-@keyframes grow{from{width:0}}
+/* range */
+.range-intro{max-width:64ch;color:var(--muted);font-size:18px;margin-bottom:26px}
+.mx{border:1px solid var(--line);background:var(--sheet);overflow-x:auto;position:relative}
+.mx table{border-collapse:collapse;width:100%;min-width:820px}
+.mx th,.mx td{border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:13px 10px;text-align:center}
+.mx tr:last-child td,.mx tr:last-child th{border-bottom:0}.mx th:last-child,.mx td:last-child{border-right:0}
+.mx thead th{font:500 11px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);vertical-align:bottom;background:var(--paper)}
+.mx tbody th{text-align:left;font:600 20px/1.15 var(--display);text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
+.mx tbody th small{display:block;font:500 10px/1.5 var(--mono);color:var(--marker);letter-spacing:.08em}
+.mx tbody tr:hover{background:color-mix(in srgb,var(--water) 9%,transparent)}
+.mx td.y::before{content:"";display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--water)}
+.mx td.n::before{content:"";display:inline-block;width:6px;height:1.5px;background:var(--line)}
+.go .mx td.y::before{animation:pop .5s ease both}
+
+/* digital */
+.dg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:start}
+.dg-intro{max-width:60ch;color:var(--muted);font-size:18px;margin-bottom:22px}
+.tool-list{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.tool{padding:18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--sheet);min-width:0;transition:background .25s}
+.tool:hover{background:var(--raise)}
+.tool h3{font-size:24px;margin:6px 0 6px}
+.tool p{font-size:15px;color:var(--muted)}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.stack span{font:500 12px/1 var(--mono);letter-spacing:.05em;padding:8px 10px;border:1px solid var(--line);background:var(--sheet)}
+.demo{display:grid;grid-template-columns:230px minmax(0,1fr);gap:22px;border:1px solid var(--line);background:var(--sheet);padding:24px;position:sticky;top:84px}
+.phone{border:2px solid var(--muted);border-radius:30px;background:var(--paper);padding:13px 11px;font-size:12.5px}
+.phone .hdr{display:flex;align-items:center;gap:7px;font-weight:600;font-size:13.5px;padding:4px 6px 9px;border-bottom:1px solid var(--line)}
+.phone .hdr i{width:8px;height:8px;border-radius:50%;background:#3FBF7F}
+.phone .hdr em{font:400 10px/1 var(--mono);font-style:normal;color:var(--muted);margin-left:auto;letter-spacing:.08em}
+.fld{display:flex;justify-content:space-between;align-items:center;padding:8px 6px;border-bottom:1px solid var(--line);color:var(--muted)}
+.fld u{display:block;height:9px;border-radius:3px;background:var(--line);text-decoration:none}
+.fld b{color:var(--ink);font-weight:500}.fld .ok{font:400 10.5px/1 var(--mono);color:#3FBF7F}
+.fld .th{display:inline-block;width:24px;height:18px;border-radius:3px;margin-left:4px;border:1px solid var(--muted);background:linear-gradient(135deg,color-mix(in srgb,var(--water) 45%,var(--paper)),var(--raise))}
+.phone canvas{width:100%;aspect-ratio:200/128;border:1px solid var(--line);border-radius:7px;margin-top:9px}
+.phone .save{margin-top:9px;height:32px;border-radius:8px;background:var(--water);color:var(--onwater);font-weight:600;display:flex;align-items:center;justify-content:center}
+.demo h4{font:600 21px/1.1 var(--display);text-transform:uppercase;letter-spacing:.03em}
+.demo .tag{margin-bottom:8px}
+.dash svg .ax{stroke:var(--line);stroke-width:1}.dash .lb{font:10px var(--mono);fill:var(--muted)}
+.dash .pl{fill:none;stroke:var(--muted);stroke-width:2;stroke-dasharray:6 5}
+.dash .ac{fill:none;stroke:var(--water);stroke-width:3.5;stroke-dasharray:1;animation:draw 7s ease-in-out infinite}
+.dash .end{fill:var(--marker);animation:endp 7s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:1}45%,100%{stroke-dashoffset:0}}
+@keyframes endp{0%,40%{opacity:0}48%,100%{opacity:1}}
+.dash .lgd{font:500 11px var(--mono);fill:var(--ink);letter-spacing:.04em}
+@media (prefers-reduced-motion:reduce){.dash .ac,.dash .end{animation:none;stroke-dashoffset:0;opacity:1}}
+.ai{margin-top:34px;border:1px solid var(--line);background:var(--sheet)}
+.ai-head{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:baseline;padding:20px 24px;border-bottom:1px solid var(--line)}
+.ai-head h3{font-size:clamp(26px,3vw,38px)}
+.ai-head p{color:var(--muted);max-width:52ch;font-size:15.5px}
+.ai-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.ai-grid div{padding:20px 22px 22px;border-left:1px solid var(--line)}
+.ai-grid div:first-child{border-left:0}
+.ai-grid b{display:block;font:600 22px/1.1 var(--display);text-transform:uppercase;letter-spacing:.03em;margin:8px 0 6px}
+.ai-grid p{font-size:15px;color:var(--muted)}
+.ai-grid .n{font:500 12px/1 var(--mono);color:var(--marker);letter-spacing:.1em}
+
+/* quote, skills, background */
+.quote{background:var(--raise);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.quote blockquote{margin:0;max-width:980px}
+.quote p.q{font:600 clamp(34px,5.4vw,72px)/1.04 var(--display);text-transform:uppercase;text-wrap:balance}
+.quote p.q span{color:var(--marker)}
+.quote footer{margin-top:20px;font:500 12px/1.6 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.skills h3{font-size:24px;padding-bottom:9px;border-bottom:2px solid var(--water);margin-bottom:12px}
+.skills ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;color:var(--muted)}
+.skills li{padding-left:18px;position:relative}
+.skills li::before{content:"";position:absolute;left:0;top:.72em;width:9px;height:1.5px;background:var(--marker)}
+.bg{display:grid;grid-template-columns:1fr 1fr;gap:30px 44px}
+.bg h3{font-size:24px;margin-bottom:12px}
+.row{display:grid;grid-template-columns:108px 1fr;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+.row .yr{font:500 12.5px/1.8 var(--mono);color:var(--marker);font-variant-numeric:tabular-nums}
+.row b{font-weight:600}.row span{display:block;color:var(--muted);font-size:15px}
+.row.hl{border-top:2px solid var(--water)}
+.langs{margin-top:18px;color:var(--muted)}
+.langs b{color:var(--ink);font-weight:600}
+.iwa{margin-top:34px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:0;border:1px solid var(--line);background:var(--sheet)}
+.iwa img{width:100%;height:100%;object-fit:cover;min-height:260px}
+.iwa div{padding:28px;display:flex;flex-direction:column;justify-content:center}
+.iwa h3{font-size:clamp(28px,3.2vw,42px);margin:10px 0 10px}
+.iwa p{color:var(--muted)}
+
+/* hero identity */
+.who{display:flex;align-items:center;gap:14px}
+.who img{width:62px;height:62px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:2px solid var(--water);padding:2px;background:var(--paper);flex:none}
+.who b{display:block;font:600 25px/1 var(--display);letter-spacing:.12em;text-transform:uppercase;margin-bottom:5px}
+.twin canvas{height:clamp(320px,60vh,560px);-webkit-mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 62%,transparent 100%)}
+.twin .note{margin-top:6px}
+.skip{position:absolute;left:-999px;top:0;background:var(--marker);color:#1B1203;padding:10px 14px;z-index:99;font:500 13px var(--mono)}
+.skip:focus{left:8px;top:8px}
+
+.jr-card.in>*{animation:rise .5s ease both}
+.jr-card.in>*:nth-child(2){animation-delay:.05s}.jr-card.in>*:nth-child(3){animation-delay:.1s}.jr-card.in>*:nth-child(4){animation-delay:.15s}.jr-card.in>*:nth-child(5){animation-delay:.2s}.jr-card.in>*:nth-child(6){animation-delay:.25s}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+.chapters li{display:block}
+
+/* responsibility step chart */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:26px}
+.panel{border:1px solid var(--line);background:var(--sheet);min-width:0}
+.panel-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.panel-head b{font:600 21px/1.2 var(--display);text-transform:uppercase;letter-spacing:.03em}
+.panel-body{padding:22px 18px}
+.tbars{margin-top:0;max-width:none}
+.step svg{width:100%}
 .step .ax{stroke:var(--line)}.step .lb{font:10px var(--mono);fill:var(--muted);text-anchor:middle}
-.step .ln{fill:none;stroke:var(--water);stroke-width:3.5;stroke-linejoin:miter}
+.step .ln{fill:none;stroke:var(--water);stroke-width:3.5;stroke-linejoin:miter;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.2s cubic-bezier(.3,.6,.2,1) .2s}
+.go.step .ln{stroke-dashoffset:0}
 .step .pre{fill:none;stroke:var(--muted);stroke-width:2;stroke-dasharray:5 5}
 .step .t{font:600 15px var(--display);fill:var(--ink);letter-spacing:.02em;text-transform:uppercase}
 .step .d{font:10px var(--mono);fill:var(--marker);letter-spacing:.05em}
 .step .pt{fill:var(--marker)}
-@media (max-width:860px){.num-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.step .ln{stroke-dashoffset:0;transition:none}}
+
+/* fitness (reads strava-monthly.json) */
+#fitness{--ride:#1FA3C4;--walk:#C98718}
+:root[data-theme="light"] #fitness{--ride:#007A99;--walk:#B56A00}
+.fit-grid{display:grid;grid-template-columns:240px 1fr;border:1px solid var(--line);background:var(--sheet)}
+.fit-grid>*{min-width:0}
+.fit-now{display:grid;grid-template-rows:1fr 1fr;border-right:1px solid var(--line)}
+.fit-now>div{padding:20px 22px;display:flex;flex-direction:column;justify-content:center}
+.fit-now>div+div{border-top:1px solid var(--line)}
+.fit-now b{font:700 56px/1 var(--display);font-variant-numeric:tabular-nums;margin-top:8px}
+.fit-now b small{font-size:22px;margin-left:5px;color:var(--muted)}
+.fit-now span{font-size:14px;color:var(--muted);margin-top:4px}
+.fit-now .tag{color:var(--ink)}
+.fit-now .tag i,.fit-tip i{display:inline-block;width:12px;height:3px;margin-right:7px;vertical-align:middle}
+.fit-plot{position:relative;padding:18px 16px 10px}
+.fit-plot svg{overflow:visible;outline-offset:3px;touch-action:pan-y}
+.fit-plot .gl{stroke:var(--line);stroke-width:1}
+.fit-plot .ax{font:11px var(--mono);fill:var(--muted)}
+.fit-plot .nm{font:600 17px var(--display);fill:var(--ink);letter-spacing:.02em;text-transform:uppercase}
+.fit-plot .nd{font:11px var(--mono);fill:var(--muted)}
+.fit-plot .cv{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.fit-plot .pt{stroke:var(--sheet);stroke-width:2}
+.fit-plot .xh{stroke:var(--muted);stroke-width:1}
+.fit-tip{position:absolute;top:10px;pointer-events:none;background:var(--ink);color:var(--paper);padding:9px 12px;font-size:13px;line-height:1.55;white-space:nowrap}
+.fit-tip b{display:block;font:600 16px/1.3 var(--display);text-transform:uppercase;letter-spacing:.03em}
+.fit-tab{margin-top:12px;font-size:14px;color:var(--muted)}
+.fit-tab summary{cursor:pointer}
+.fit-tab table{border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}
+.fit-tab th,.fit-tab td{padding:5px 22px 5px 0;text-align:right;border-bottom:1px solid var(--line);font-weight:400}
+.fit-tab th:first-child{text-align:left}
+.fit-tab thead th{font:500 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+
+/* contact */
+.contact{padding-bottom:120px;overflow:hidden}
+.contact .wrap{position:relative}
+.contact h2{font-size:clamp(44px,7.2vw,108px);margin-top:14px}
+.contact h2 span{display:block}
+.contact h2 em{font-style:normal;color:var(--water)}
+.contact p.say{max-width:56ch;color:var(--muted);font-size:18.5px;margin-top:20px}
+.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);margin-top:30px;max-width:820px}
+.links a{display:block;padding:22px 24px;text-decoration:none;color:var(--ink);background:var(--sheet);overflow-wrap:anywhere;transition:background .2s,color .2s}
+.links a+a{border-left:1px solid var(--line)}
+.links a:hover{background:var(--marker);color:#1B1203}.links a:hover .tag{color:#1B1203}
+.links b{display:block;font:500 17px/1.4 var(--mono);margin-top:8px}
+body>footer{padding:26px 0 44px;border-top:1px solid var(--line);font:400 12.5px/1.7 var(--mono);letter-spacing:.03em;color:var(--muted)}
+
+/* smaller screens */
+@media (max-width:1060px){
+  .hero-grid,.film-grid,.nag-grid,.dg,.jr,.iwa{grid-template-columns:minmax(0,1fr)}
+  .jr-map{border-right:0;border-bottom:1px solid var(--line)}
+  .demo{position:static}
+  .viz3{grid-template-columns:minmax(0,1fr)}
+  .chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:0 18px}
+  .ai-grid{grid-template-columns:repeat(2,1fr)}
+  .ai-grid div:nth-child(3){border-left:0}.ai-grid div:nth-child(n+3){border-top:1px solid var(--line)}
+  .statrow{grid-template-columns:repeat(3,1fr)}
+  .statrow div:nth-child(4){border-left:0;padding-left:0}
+  .statrow div:nth-child(n+4){border-top:1px solid var(--line)}
+  .hero{padding-top:36px}
+  .twin canvas{height:min(70vw,520px)}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  section{padding:68px 0}
+  .wrap{padding:0 18px}
+  .top .wrap{gap:10px;height:54px}
+  .brand{font-size:19px}
+  .top nav a{padding:9px 8px;font-size:11px}
+  #theme{padding:8px 9px}
+  .sec-head{margin-bottom:28px}
+  .proj,.skills,.bg,.two{grid-template-columns:minmax(0,1fr)}
+  .jr-nav{grid-template-columns:repeat(5,minmax(118px,1fr));overflow-x:auto}
+  .jr-card{padding:20px}
+  .jr-card .big{font-size:52px}
+  .demo{grid-template-columns:minmax(0,1fr);padding:18px}
+  .phone{max-width:250px;margin:0 auto}
+  .tool-list{grid-template-columns:1fr}
+  .statrow{grid-template-columns:repeat(2,1fr)}
+  .statrow div{padding:16px 12px 14px}
+  .statrow div:nth-child(odd){border-left:0;padding-left:0}
+  .statrow div:nth-child(4){border-left:1px solid var(--line);padding-left:12px}
+  .statrow div:nth-child(n+3){border-top:1px solid var(--line)}
+  .statrow div:last-child{grid-column:1/-1}
+  .tbars .b{grid-template-columns:118px 1fr 36px;gap:10px}
+  .tbars .b span{font-size:16px}.tbars .b span small{display:block;margin:3px 0 0}
+  .fit-grid{grid-template-columns:1fr}.fit-now{grid-template-rows:none;grid-template-columns:1fr 1fr;border-right:0;border-bottom:1px solid var(--line)}.fit-now>div{padding:16px}.fit-now>div+div{border-top:0;border-left:1px solid var(--line)}.fit-now b{font-size:42px}.fit-plot{padding:14px 10px 8px}
+  .links{grid-template-columns:1fr}.links a+a{border-left:0;border-top:1px solid var(--line)}
+  .card{padding:20px}.card h3{font-size:29px}
+  .facts div{padding:16px 14px 14px}
+  .row{grid-template-columns:86px 1fr}
+  .chapters{grid-template-columns:1fr}
+  .ai-grid{grid-template-columns:1fr}
+  .ai-grid div{border-left:0}.ai-grid div+div{border-top:1px solid var(--line)}
+  .plq b{font-size:28px}.plq{padding:9px 14px 10px}
+  .btn{padding:14px 16px}
+}
 </style>
-<section id="numbers">
+<noscript><style>[data-rv]{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#film">Skip to the film</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Anuj <i>Patel</i></a>
+    <nav aria-label="Sections">
+      <a href="#film">Film</a>
+      <a href="#nag">Nag River</a>
+      <a href="#journey">Journey</a>
+      <a href="#work">Projects</a>
+      <a href="#range">Range</a>
+      <a href="#digital">Digital and AI</a>
+      <a href="#background">Background</a>
+      <a href="#fitness" id="fit-link" hidden>Fitness</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button type="button" id="theme" aria-label="Switch between dark and light">Light</button>
+  </div>
+  <div id="bar" aria-hidden="true"></div>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="who">
+          <img src="anuj-patel.jpg?v=3" width="62" height="62" alt="Anuj Patel">
+          <div><b>Anuj Patel</b><p class="tag">Project Manager · Tata Consulting Engineers · Nagpur, India</p></div>
+        </div>
+        <h1>I manage the programmes that keep city <em>rivers clean</em> and taps running.</h1>
+        <p class="lede"><strong>Civil engineer from IIT Roorkee</strong>, nine years in, seven of them on water supply and sewerage programmes funded by JICA, ADB and AfDB in India and Rwanda. I run the Nag River pollution abatement programme for TCE and build the digital tools my teams report with.</p>
+        <div class="creds">
+          <div class="plq"><b>IIT Roorkee</b><span>B.Tech, Civil Engineering · 2017</span></div>
+          <div class="plq"><b>IIM Nagpur</b><span>Executive MBA · 2025 to 2027</span></div>
+        </div>
+        <div class="cta">
+          <a class="btn pri" href="#film"><span aria-hidden="true">&#9654;</span> Watch the 90-second film</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="twin">
+        <canvas id="twin" role="img" aria-label="Animated model of a made-up riverside city. First, city drains carry sewage into the river. Then an interceptor sewer along the bank picks up every drain. Then a treatment plant returns clean water to the river. Last, the streets lift to show every home joined to the sewers."></canvas>
+        <div class="steps" id="twin-steps" role="group" aria-label="Steps of a river clean-up">
+          <button type="button" class="on">01 Today</button>
+          <button type="button">02 Intercept</button>
+          <button type="button">03 Treat</button>
+          <button type="button">04 Connect homes</button>
+        </div>
+        <p id="twin-cap" aria-live="polite">Today: city drains carry sewage straight into the river.</p>
+        <p class="note">What a river clean-up programme builds, drawn live. Illustrative model, not a map of any project. Drag to rotate.</p>
+      </div>
+    </div>
+    <div class="statrow" data-rv>
+      <div><b><span data-n="9">9</span><small>yrs</small></b><span>of experience</span></div>
+      <div><b><span data-n="7">7</span><small>yrs</small></b><span>in water and wastewater</span></div>
+      <div><b><span data-n="3">3</span></b><span>lenders: JICA, ADB, AfDB</span></div>
+      <div><b><span data-n="2">2</span></b><span>countries: India, Rwanda</span></div>
+      <div><b>&#8377;<span data-n="1927">1,927</span><small>Cr</small></b><span>programme in delivery</span></div>
+    </div>
+  </div>
+  <div class="mq" aria-label="Lenders and clients worked with">
+    <ul>
+      <li>JICA<small>LENDER</small></li><li>Asian Development Bank<small>LENDER</small></li><li>African Development Bank<small>LENDER</small></li><li>Nagpur Municipal Corporation<small>CLIENT</small></li><li>NRCD, Ministry of Jal Shakti<small>CLIENT</small></li><li>WASAC Rwanda<small>CLIENT</small></li><li>PHED West Bengal<small>CLIENT</small></li><li>TNUIFSL<small>CLIENT</small></li><li>DRDO<small>CLIENT</small></li>
+      <li aria-hidden="true">JICA<small>LENDER</small></li><li aria-hidden="true">Asian Development Bank<small>LENDER</small></li><li aria-hidden="true">African Development Bank<small>LENDER</small></li><li aria-hidden="true">Nagpur Municipal Corporation<small>CLIENT</small></li><li aria-hidden="true">NRCD, Ministry of Jal Shakti<small>CLIENT</small></li><li aria-hidden="true">WASAC Rwanda<small>CLIENT</small></li><li aria-hidden="true">PHED West Bengal<small>CLIENT</small></li><li aria-hidden="true">TNUIFSL<small>CLIENT</small></li><li aria-hidden="true">DRDO<small>CLIENT</small></li>
+    </ul>
+  </div>
+</section>
+
+<section id="film">
   <div class="wrap">
     <div class="sec-head">
-      <h2>The career in numbers</h2>
-      <p class="tag">Sheet 02 / 08 · every figure from my own record</p>
+      <h2>My story in <em>90 seconds</em></h2>
+      <p class="tag">Film · <span id="film-len">1 min 28 s</span> · captions on screen, so it works with the sound off</p>
     </div>
-    <div class="num-grid">
+    <div class="film-grid">
+      <div class="player" data-rv>
+        <video id="vid" controls preload="metadata" playsinline poster="anuj-patel-intro-poster.jpg?v=3">
+          <source src="anuj-patel-intro.mp4?v=3" type="video/mp4">
+          Your browser cannot play this video. <a href="anuj-patel-intro.mp4?v=3">Download it here</a>.
+        </video>
+      </div>
+      <ol class="chapters" id="chapters" aria-label="Jump to a chapter"></ol>
+    </div>
+    <p class="note">Every frame is drawn by code, with an AI voice and a synthesised score. The city model in it is illustrative, not a project drawing.</p>
+  </div>
+</section>
+
+<section id="nag">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Now: the <em>Nag River</em> programme</h2>
+      <p class="tag">Nagpur, India · November 2024 to present</p>
+    </div>
+    <div class="nag-grid">
+      <div class="nag-txt" data-rv>
+        <div class="meta"><span class="chip fund">JICA</span><span class="chip">Sewerage</span><span class="chip">Project Manager (TCE, lead partner)</span></div>
+        <h3>Pollution Abatement of River Nag</h3>
+        <p>A sewerage programme for Nagpur Municipal Corporation that intercepts and treats the wastewater now reaching the Nag and Pili rivers. I am TCE's Project Manager on the project management consultancy, a TCE-led joint venture.</p>
+        <ul>
+          <li>Support tendering of the construction packages under JICA Standard Bidding Documents.</li>
+          <li>Run the consultancy contract: staffing, man-month control and billing across three currencies.</li>
+          <li>Issue the monthly and quarterly progress reports and NRCD proformas.</li>
+          <li>Led a 12-month river water-quality monitoring programme at 13 stations.</li>
+          <li>Oversaw topographic and drone surveys of both rivers and field surveys of 40 riverside settlements.</li>
+          <li>Coordinate the client, ministry, lender, JV partners and a 15-agency city committee.</li>
+        </ul>
+      </div>
+      <div data-rv>
+        <div class="facts">
+          <div><b>&#8377;<span data-n="1927">1,927</span> Cr</b><span>programme cost</span></div>
+          <div><b><span data-n="5">5</span></b><span>construction packages</span></div>
+          <div><b><span data-n="102">102</span> MLD</b><span>sewage treatment capacity</span></div>
+          <div><b><span data-n="48.78" data-d="2">48.78</span> km</b><span>interceptor sewers</span></div>
+          <div><b><span data-n="131861">131,861</span></b><span>homes to be connected</span></div>
+          <div><b>JICA</b><span>ODA loan from Japan</span></div>
+        </div>
+        <p class="note">Programme figures as published by NMC, NRCD and JICA.</p>
+      </div>
+    </div>
+    <div class="viz3">
+      <figure class="smap" data-rv>
+        <h4>Who the consultancy works with</h4>
+        <svg viewBox="0 0 440 330" role="img" aria-label="Stakeholder map. The project management consultancy sits at the centre, linked to Nagpur Municipal Corporation, NRCD, JICA, JV partners, contractors and city agencies.">
+          <g><line class="sp" x1="220" y1="165" x2="220" y2="36"/><line class="sp" x1="220" y1="165" x2="365" y2="92"/><line class="sp" x1="220" y1="165" x2="365" y2="240"/><line class="sp" x1="220" y1="165" x2="220" y2="296"/><line class="sp" x1="220" y1="165" x2="75" y2="240"/><line class="sp" x1="220" y1="165" x2="75" y2="92"/></g>
+          <rect class="nd" x="147" y="8" width="146" height="52"/><text class="t1" x="220" y="32">NMC</text><text class="t2" x="220" y="49">CLIENT</text>
+          <rect class="nd" x="292" y="66" width="146" height="52"/><text class="t1" x="365" y="90">NRCD</text><text class="t2" x="365" y="107">MIN. OF JAL SHAKTI</text>
+          <rect class="nd" x="292" y="214" width="146" height="52"/><text class="t1" x="365" y="238">JICA</text><text class="t2" x="365" y="255">LENDER</text>
+          <rect class="nd" x="147" y="270" width="146" height="52"/><text class="t1" x="220" y="294">Contractors</text><text class="t2" x="220" y="311">5 PACKAGES</text>
+          <rect class="nd" x="2" y="214" width="146" height="52"/><text class="t1" x="75" y="238">City agencies</text><text class="t2" x="75" y="255">ROADS, UTILITIES</text>
+          <rect class="nd" x="2" y="66" width="146" height="52"/><text class="t1" x="75" y="90">JV partners</text><text class="t2" x="75" y="107">INDIA, JAPAN, SPAIN</text>
+          <rect class="hub" x="140" y="130" width="160" height="70"/><text class="t1 ht" x="220" y="161">PMC, TCE-led</text><text class="t2 ht" x="220" y="181">WHERE I SIT</text>
+        </svg>
+        <figcaption>Who the consultancy answers to and coordinates with.</figcaption>
+      </figure>
+      <figure data-rv>
+        <h4>What gets built, in five packages</h4>
+        <ol class="pk">
+          <li><b>CP-1</b><span>Interceptor and diverting works</span></li>
+          <li><b>CP-2</b><span>Sewage treatment plants and pumping stations</span></li>
+          <li><b>CP-3</b><span>North sewerage network</span></li>
+          <li><b>CP-4</b><span>Central sewerage network</span></li>
+          <li><b>CP-5</b><span>Electric crematorium and non-sewerage works</span></li>
+        </ol>
+        <figcaption>Interceptors run along the Nag and Pili rivers. The zone networks feed them.</figcaption>
+      </figure>
+      <figure class="streak" data-rv>
+        <h4>Reporting streak</h4>
+        <div class="dots" role="img" aria-label="24 dots, one for each monthly progress report from November 2024 to October 2026. Every third dot is a quarterly report."><span style="--i:0"></span><span style="--i:1"></span><span class="q" style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span class="q" style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span class="q" style="--i:8"></span><span style="--i:9"></span><span style="--i:10"></span><span class="q" style="--i:11"></span><span style="--i:12"></span><span style="--i:13"></span><span class="q" style="--i:14"></span><span style="--i:15"></span><span style="--i:16"></span><span class="q" style="--i:17"></span><span style="--i:18"></span><span style="--i:19"></span><span class="q" style="--i:20"></span><span style="--i:21"></span><span style="--i:22"></span><span class="q" style="--i:23"></span></div>
+        <p style="margin-top:14px"><b>24 / 24</b></p>
+        <figcaption>Monthly reports issued, November 2024 to October 2026. Amber marks the 8 quarterly reports.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>The <em>journey</em> so far</h2>
+      <p class="tag">Plays by itself · pick a stop to jump</p>
+    </div>
+    <div class="jr" data-rv>
+      <div class="jr-map"><canvas id="route" role="img" aria-label="Map of where the work has been: Roorkee, Gurugram, Kolkata, Madurai, Kigali and Nagpur, joined by arcs in career order."></canvas></div>
+      <div class="jr-card" aria-live="polite">
+        <p class="when" id="jr-when">Jul 2017 to Jul 2019 · Gurugram, India</p>
+        <h3 id="jr-title">Ridobiko</h3>
+        <p class="role" id="jr-role">Digital Marketing Head</p>
+        <p class="big" id="jr-big">2 yrs</p>
+        <p class="lab" id="jr-lab">inside a startup, learning data and the web</p>
+        <ul id="jr-list"><li>Led SEO, social media, campaigns and web analytics for a bike-rental startup.</li><li>Picked up the habit that stayed: if a tool is missing, build it.</li></ul>
+      </div>
+    </div>
+    <div class="jr-nav" id="jr-nav" role="group" aria-label="Career stops">
+      <button type="button" class="on"><small>2017 · GURUGRAM</small>Ridobiko</button>
+      <button type="button"><small>2019 · KOLKATA</small>Smart water</button>
+      <button type="button"><small>2022 · MADURAI, KOLKATA</small>Design work</button>
+      <button type="button"><small>2023 · KIGALI</small>Rwanda</button>
+      <button type="button"><small>2024 · NAGPUR</small>Nag River</button>
+    </div>
+    <div class="two">
       <figure class="panel" data-rv>
         <div class="panel-head"><b>Months on each assignment</b><span class="tag">Amber = still counting</span></div>
-        <div class="panel-body bars" id="tbars">
-          <div class="b live"><span>Nag River<small>JICA</small></span><div class="rail"><i style="--w:69.4%"></i></div><em id="nagm">25</em></div>
+        <div class="panel-body tbars" id="tbars">
+          <div class="b live"><span>Nag River<small>JICA</small></span><div class="rail"><i style="--w:72.2%"></i></div><em id="nagm">26</em></div>
           <div class="b"><span>Rwanda<small>AfDB</small></span><div class="rail"><i style="--w:36.1%"></i></div><em>13</em></div>
-          <div class="b"><span>Madurai, DRDO<small>ADB · DESIGN</small></span><div class="rail"><i style="--w:25%"></i></div><em>9</em></div>
+          <div class="b"><span>Madurai, DRDO<small>DESIGN</small></span><div class="rail"><i style="--w:25%"></i></div><em>9</em></div>
           <div class="b"><span>Smart water<small>ADB</small></span><div class="rail"><i style="--w:100%"></i></div><em>36</em></div>
           <div class="b"><span>Ridobiko<small>STARTUP</small></span><div class="rail"><i style="--w:66.7%"></i></div><em>24</em></div>
         </div>
@@ -336,7 +602,7 @@ section{padding:60px 0;border-top:1px solid var(--line);scroll-margin-top:56px}
           <line class="ax" x1="50" y1="236" x2="500" y2="236"/>
           <g class="lb"><text x="74" y="252">2018</text><text x="168" y="252">2020</text><text x="263" y="252">2022</text><text x="358" y="252">2024</text><text x="453" y="252">2026</text></g>
           <path class="pre" d="M50 216H145"/>
-          <path class="ln draw" pathLength="1" d="M165 180H287V140H367V100H397V60H498"/>
+          <path class="ln" pathLength="1" d="M165 180H287V140H367V100H397V60H498"/>
           <circle class="pt" cx="498" cy="60" r="6"/>
           <text class="t" x="50" y="208">Marketing Head</text><text class="d" x="50" y="230">JUL 2017 · RIDOBIKO</text>
           <text class="t" x="215" y="198">Engineer, TCE</text><text class="d" x="215" y="212">DEC 2019</text>
@@ -346,148 +612,17 @@ section{padding:60px 0;border-top:1px solid var(--line);scroll-margin-top:56px}
         </svg>
       </figure>
     </div>
+    <p class="note">With Tata Consulting Engineers since December 2019: consultant until June 2022, on rolls since July 2022, promoted from Assistant Manager to Manager.</p>
   </div>
 </section>
 
-<style>
-.proj{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.card{border:1px solid var(--line);background:var(--sheet);padding:24px;display:flex;flex-direction:column;gap:12px;min-width:0;transition:transform .25s,box-shadow .25s,border-color .25s}
-.card:not(.lead):hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--line);border-color:var(--ink)}
-.card.lead{grid-column:1/-1;border-color:var(--ink);border-left:6px solid var(--water)}
-.card h3{font-size:30px;text-transform:uppercase}
-.card.lead h3{font-size:clamp(32px,4.6vw,48px)}
-.meta{display:flex;flex-wrap:wrap;gap:6px 8px}
-.card p{max-width:66ch}
-.card ul{margin:0;padding-left:18px;display:grid;gap:6px}
-.lead-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
-.lead-grid>*{min-width:0}
-.facts{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:6px}
-.facts div{padding:12px 14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.facts b{display:block;font:700 28px/1.05 var(--display);font-variant-numeric:tabular-nums}
-.facts span{font-size:13px;color:var(--muted)}
-.smap .sp{stroke:var(--water);stroke-width:1.5;stroke-dasharray:5 6;animation:flow 1.6s linear infinite}
-.smap .nd{fill:var(--paper);stroke:var(--line)}
-.smap .hub{fill:var(--ink);stroke:var(--ink)}
-.smap .t1{font:600 16px var(--display);fill:var(--ink);text-anchor:middle;letter-spacing:.03em;text-transform:uppercase}
-.smap .t2{font:10px var(--mono);fill:var(--muted);text-anchor:middle;letter-spacing:.04em}
-.smap .ht{fill:var(--paper)}
-figcaption{margin-top:6px;font-size:13px;color:var(--muted)}
-.viz3{display:grid;grid-template-columns:1fr 1.15fr 1fr;border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:8px}
-.viz3>*{padding:16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0}
-.viz3 h4{margin:0 0 12px;font:600 17px/1.2 var(--display);text-transform:uppercase;letter-spacing:.03em}
-.donut{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center}
-.donut circle{fill:none;stroke-width:18}
-.donut .s1{stroke:var(--water)}.donut .s2{stroke:var(--marker)}.donut .s3{stroke:var(--muted)}
-.go .donut circle{animation:seg 1.3s ease both}.go .donut .s2{animation-delay:.25s}.go .donut .s3{animation-delay:.5s}
-@keyframes seg{from{stroke-dasharray:0 100}}
-.donut text{font:700 15px var(--display);fill:var(--ink);text-anchor:middle}
-.lg{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:13px}
-.lg li{display:grid;grid-template-columns:12px 1fr;gap:8px;align-items:start;color:var(--muted)}
-.lg i{width:12px;height:12px;margin-top:4px}.lg b{display:block;color:var(--ink);font:600 16px/1.1 var(--display);font-variant-numeric:tabular-nums}
-.viz3 .b{grid-template-columns:104px 1fr 56px}.viz3 .b span{font-size:15px}
-.dots{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;max-width:280px}
-.dots span{aspect-ratio:1;border-radius:50%;background:var(--water)}
-.dots span.q{background:var(--marker)}
-.go .dots span{animation:pop .45s ease both;animation-delay:calc(var(--i)*45ms)}
-@keyframes pop{from{transform:scale(0);opacity:0}}
-.streak b{font:700 40px/1 var(--display);color:var(--water)}
-.mini{border:1px solid var(--line);background:var(--paper);padding:8px 10px}
-.mini .pipe{fill:none;stroke:var(--water);stroke-width:2.5;stroke-dasharray:6 6;animation:flow 1.5s linear infinite}
-.mini .nd{fill:var(--sheet);stroke:var(--ink);stroke-width:1.3}
-.mini .lb{font:9px var(--mono);fill:var(--muted);text-anchor:middle;letter-spacing:.05em}
-.mini .wl{fill:var(--water);opacity:.75;transform-box:fill-box;transform-origin:bottom;animation:lvl 5s ease-in-out infinite}
-.mini .wl.b2{animation-delay:-1.7s}.mini .wl.b3{animation-delay:-3.1s}
-@keyframes lvl{0%,100%{transform:scaleY(.45)}50%{transform:scaleY(1)}}
-.mini .sp{fill:none;stroke:var(--marker);stroke-width:1.8}
-.mini .live{fill:var(--marker);animation:blink 1.2s steps(2) infinite}
-@keyframes blink{50%{opacity:.15}}
-.mini .tree{fill:none;stroke:var(--water);stroke-width:2}
-.go .mini .tree{animation:drawin 2.2s ease both}
-@media (max-width:900px){.viz3{grid-template-columns:1fr}.facts{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:820px){.proj,.lead-grid{grid-template-columns:1fr}}
-</style>
-<section id="projects">
+<section id="work">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Projects</h2>
-      <p class="tag">Sheet 03 / 08 · public, headline details only</p>
+      <h2>Earlier <em>projects</em></h2>
+      <p class="tag">Public, headline details only</p>
     </div>
     <div class="proj">
-      <article class="card lead" data-rv>
-        <div class="meta"><span class="chip fund">JICA</span><span class="chip">Nov 2024 to present</span><span class="chip">Nagpur, India</span><span class="chip">Project Manager (TCE, lead partner)</span></div>
-        <h3>Pollution Abatement of River Nag</h3>
-        <div class="facts">
-          <div><b>₹1,927 Cr</b><span>programme cost</span></div>
-          <div><b>5</b><span>construction packages</span></div>
-          <div><b>102 MLD</b><span>treatment, new and upgraded</span></div>
-          <div><b>1.3 lakh</b><span>houses to be connected</span></div>
-          <div><b>25 lakh</b><span>people in the service area</span></div>
-        </div>
-        <div class="lead-grid">
-          <div>
-            <p>A sewerage programme for Nagpur Municipal Corporation that intercepts and treats the wastewater now reaching the Nag and Pili rivers. I am TCE's Project Manager on the project management consultancy, a TCE-led joint venture.</p>
-            <ul style="margin-top:12px">
-              <li>Support tendering of the construction packages under JICA Standard Bidding Documents.</li>
-              <li>Run the consultancy contract: staffing, man-month control and billing across three currencies.</li>
-              <li>Issue the monthly and quarterly progress reports and NRCD proformas.</li>
-              <li>Led a 12-month river water-quality monitoring programme at 13 stations.</li>
-              <li>Oversaw topographic and drone surveys of both rivers and field surveys of 40 riverside settlements.</li>
-              <li>Coordinate the client, ministry, lender, JV partners and a 15-agency city committee.</li>
-            </ul>
-          </div>
-          <figure class="smap">
-            <svg viewBox="0 0 480 330" role="img" aria-label="Stakeholder map. The project management consultancy sits at the centre, linked to Nagpur Municipal Corporation, NRCD, JICA, JV partners, contractors and city agencies.">
-              <g><line class="sp" x1="240" y1="165" x2="240" y2="40"/><line class="sp" x1="240" y1="165" x2="408" y2="92"/><line class="sp" x1="240" y1="165" x2="408" y2="244"/><line class="sp" x1="240" y1="165" x2="240" y2="296"/><line class="sp" x1="240" y1="165" x2="72" y2="244"/><line class="sp" x1="240" y1="165" x2="72" y2="92"/></g>
-              <rect class="nd" x="176" y="16" width="128" height="46"/><text class="t1" x="240" y="37">NMC</text><text class="t2" x="240" y="52">CLIENT</text>
-              <rect class="nd" x="344" y="68" width="128" height="46"/><text class="t1" x="408" y="89">NRCD</text><text class="t2" x="408" y="104">MIN. OF JAL SHAKTI</text>
-              <rect class="nd" x="344" y="220" width="128" height="46"/><text class="t1" x="408" y="241">JICA</text><text class="t2" x="408" y="256">LENDER</text>
-              <rect class="nd" x="176" y="272" width="128" height="46"/><text class="t1" x="240" y="293">Contractors</text><text class="t2" x="240" y="308">5 PACKAGES</text>
-              <rect class="nd" x="8" y="220" width="128" height="46"/><text class="t1" x="72" y="241">City agencies</text><text class="t2" x="72" y="256">ROADS · UTILITIES</text>
-              <rect class="nd" x="8" y="68" width="128" height="46"/><text class="t1" x="72" y="89">JV partners</text><text class="t2" x="72" y="104">INDIA · JAPAN · SPAIN</text>
-              <rect class="hub" x="166" y="134" width="148" height="62"/><text class="t1 ht" x="240" y="161">PMC, TCE-led</text><text class="t2 ht" x="240" y="180">WHERE I SIT</text>
-            </svg>
-            <figcaption>Who the consultancy answers to and coordinates with.</figcaption>
-          </figure>
-        </div>
-        <div class="viz3">
-          <figure>
-            <h4>Who funds it</h4>
-            <div class="donut">
-              <svg viewBox="0 0 160 160" role="img" aria-label="Funding split: Central Government 1,115.22 crore, Government of Maharashtra 507.36 crore, Nagpur Municipal Corporation 304.41 crore.">
-                <g transform="rotate(-90 80 80)">
-                  <circle class="s1" cx="80" cy="80" r="60" pathLength="100" stroke-dasharray="57.87 100"/>
-                  <circle class="s2" cx="80" cy="80" r="60" pathLength="100" stroke-dasharray="26.33 100" stroke-dashoffset="-57.87"/>
-                  <circle class="s3" cx="80" cy="80" r="60" pathLength="100" stroke-dasharray="15.8 100" stroke-dashoffset="-84.2"/>
-                </g>
-                <text x="80" y="78">₹1,927</text><text x="80" y="96">CRORE</text>
-              </svg>
-              <ul class="lg">
-                <li><i style="background:var(--water)"></i><span><b>₹1,115.22 Cr</b>Central Government</span></li>
-                <li><i style="background:var(--marker)"></i><span><b>₹507.36 Cr</b>Government of Maharashtra</span></li>
-                <li><i style="background:var(--muted)"></i><span><b>₹304.41 Cr</b>Nagpur Municipal Corporation</span></li>
-              </ul>
-            </div>
-            <figcaption>Backed by a JICA ODA loan of ¥29.08 billion signed in March 2020.</figcaption>
-          </figure>
-          <figure>
-            <h4>What gets built, in kilometres of sewer</h4>
-            <div class="bars">
-              <div class="b"><span>North zone</span><div class="rail"><i style="--w:100%"></i></div><em>247.9</em></div>
-              <div class="b"><span>Central zone</span><div class="rail"><i style="--w:85.4%"></i></div><em>211.6</em></div>
-              <div class="b live"><span>Interceptors</span><div class="rail"><i style="--w:19.7%"></i></div><em>48.78</em></div>
-            </div>
-            <figcaption>Interceptors run along the Nag and Pili rivers. Zone sewers feed them.</figcaption>
-          </figure>
-          <figure class="streak">
-            <h4>Reporting streak</h4>
-            <div class="dots" role="img" aria-label="24 dots, one for each monthly progress report from November 2024 to October 2026. Every third dot is a quarterly report."><span style="--i:0"></span><span style="--i:1"></span><span class="q" style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span class="q" style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span class="q" style="--i:8"></span><span style="--i:9"></span><span style="--i:10"></span><span class="q" style="--i:11"></span><span style="--i:12"></span><span style="--i:13"></span><span class="q" style="--i:14"></span><span style="--i:15"></span><span style="--i:16"></span><span class="q" style="--i:17"></span><span style="--i:18"></span><span style="--i:19"></span><span class="q" style="--i:20"></span><span style="--i:21"></span><span style="--i:22"></span><span class="q" style="--i:23"></span></div>
-            <p style="margin-top:12px"><b>24 / 24</b></p>
-            <figcaption>Monthly reports issued, November 2024 to October 2026. Amber marks the 8 quarterly reports.</figcaption>
-          </figure>
-        </div>
-        <p class="note">Programme figures as published by NMC, NRCD and JICA.</p>
-      </article>
-
       <article class="card" data-rv>
         <div class="meta"><span class="chip fund">AfDB</span><span class="chip">Aug 2023 to Sep 2024</span><span class="chip">Kigali, Rwanda</span></div>
         <h3>Busogwe Water Supply &amp; Bishya Dam</h3>
@@ -527,7 +662,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--muted)}
         <div class="meta"><span class="chip fund">ADB</span><span class="chip">Dec 2022 to Aug 2023</span><span class="chip">Design Engineer</span></div>
         <h3>Madurai Sewerage DPR &amp; DRDO Water Supply</h3>
         <div class="mini"><svg viewBox="0 0 400 78" role="img" aria-label="Schematic of a branching sewer network draining to a treatment plant.">
-          <path class="tree draw" pathLength="1" d="M20 14L90 30M30 62L90 30M90 30L170 40M120 8L170 40M140 70L170 40M170 40L260 38M220 10L260 38M230 68L260 38M260 38L330 38"/>
+          <path class="tree" d="M20 14L90 30M30 62L90 30M90 30L170 40M120 8L170 40M140 70L170 40M170 40L260 38M220 10L260 38M230 68L260 38M260 38L330 38"/>
           <circle class="nd" cx="348" cy="38" r="16"/><g class="lb"><text x="348" y="41">STP</text></g>
         </svg></div>
         <ul>
@@ -545,25 +680,11 @@ figcaption{margin-top:6px;font-size:13px;color:var(--muted)}
   </div>
 </section>
 
-<style>
-.range-intro{max-width:64ch;color:var(--muted);font-size:17px;margin-bottom:24px}
-.mx{border:1px solid var(--ink);background:var(--sheet);overflow-x:auto}
-.mx table{border-collapse:collapse;width:100%;min-width:800px}
-.mx th,.mx td{border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:12px 10px;text-align:center}
-.mx tr:last-child td,.mx tr:last-child th{border-bottom:0}.mx th:last-child,.mx td:last-child{border-right:0}
-.mx thead th{font:500 11px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);vertical-align:bottom;background:var(--paper)}
-.mx tbody th{text-align:left;font:600 19px/1.15 var(--display);text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
-.mx tbody th small{display:block;font:500 10px/1.5 var(--mono);color:var(--marker);letter-spacing:.08em}
-.mx tbody tr:hover{background:color-mix(in srgb,var(--water) 8%,transparent)}
-.mx td.y::before{content:"";display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--water)}
-.mx td.n::before{content:"";display:inline-block;width:6px;height:1.5px;background:var(--line)}
-.go .mx td.y::before{animation:pop .5s ease both}
-</style>
 <section id="range">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Range across the project cycle</h2>
-      <p class="tag">Sheet 04 / 08 · filled = done on that project</p>
+      <h2>Range across the <em>project cycle</em></h2>
+      <p class="tag">Filled = done on that project</p>
     </div>
     <p class="range-intro">Most engineers see one slice of a project. Across five assignments I have worked every stage, from the first survey to the monthly bill, on both the design side and the management side.</p>
     <div data-rv><div class="mx">
@@ -581,114 +702,90 @@ figcaption{margin-top:6px;font-size:13px;color:var(--muted)}
   </div>
 </section>
 
-<style>
-.tools-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:28px;align-items:start}
-.tools-grid>*{min-width:0}
-.tools-intro{max-width:60ch;color:var(--muted);font-size:17px;margin-bottom:20px}
-.tool-list{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--ink);border-left:1px solid var(--line)}
-.tool{padding:18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--sheet);min-width:0;transition:background .25s}
-.tool:hover{background:color-mix(in srgb,var(--water) 9%,var(--sheet))}
-.tool h3{font-size:23px;text-transform:uppercase;margin:6px 0 6px}
-.tool p{font-size:15px;color:var(--muted)}
-.tool .tag{color:var(--water)}
-.dash svg .ax{stroke:var(--line);stroke-width:1}.dash .lb{font:10px var(--mono);fill:var(--muted)}
-.dash .pl{fill:none;stroke:var(--muted);stroke-width:2;stroke-dasharray:6 5}
-.dash .ac{fill:none;stroke:var(--water);stroke-width:3.5;stroke-dasharray:1;animation:draw 7s ease-in-out infinite}
-.dash .end{fill:var(--marker);animation:endp 7s ease-in-out infinite}
-@keyframes draw{0%{stroke-dashoffset:1}45%,100%{stroke-dashoffset:0}}
-@keyframes endp{0%,40%{opacity:0}48%,100%{opacity:1}}
-.dash .lgd{font:500 11px var(--mono);fill:var(--ink);letter-spacing:.04em}
-.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.stack span{font:500 12px/1 var(--mono);letter-spacing:.05em;padding:8px 10px;border:1px solid var(--ink);background:var(--sheet)}
-.tools-grid .dash{position:sticky;top:72px}
-@media (max-width:900px){.tools-grid{grid-template-columns:1fr}.tools-grid .dash{position:static}}
-@media (max-width:520px){.tool-list{grid-template-columns:1fr}}
-</style>
-<section id="tools">
+<section id="digital">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Digital tools I build</h2>
-      <p class="tag">Sheet 05 / 08 · engineer who codes</p>
+      <h2>Digital and <em>AI</em></h2>
+      <p class="tag">An engineer who builds the missing tool</p>
     </div>
-    <div class="tools-grid">
+    <div class="dg">
       <div data-rv>
-        <p class="tools-intro">I trained as a civil engineer and spent two years in a tech startup. On every project since, I have built the tool the team was missing.</p>
+        <p class="dg-intro">I trained as a civil engineer and spent two years in a tech startup. On every project since, I have built the tool the team was missing.</p>
         <div class="tool-list">
-          <div class="tool"><p class="tag">Dashboards</p><h3>Reporting dashboards</h3><p>In-house dashboards that turn project records into monthly progress and billing summaries, with reconciliation checks built in.</p></div>
+          <div class="tool"><p class="tag">Android</p><h3>Field apps</h3><p>A household survey app with photos, GPS and a live map, and a driver-tracking app for project vehicles.</p></div>
           <div class="tool"><p class="tag">3D · web</p><h3>Plant and network models</h3><p>Browser models of treatment plants and sewer networks that a review meeting can walk through.</p></div>
+          <div class="tool"><p class="tag">Dashboards</p><h3>Reporting dashboards</h3><p>In-house dashboards that turn project records into monthly progress and billing summaries, with reconciliation checks built in.</p></div>
           <div class="tool"><p class="tag">Python · ffmpeg</p><h3>Progress films</h3><p>Motion-graphic videos for review meetings, with charts, maps and site photos built from the monthly reports.</p></div>
           <div class="tool"><p class="tag">IoT · O&amp;M</p><h3>Smart water control room</h3><p>Live plant and network data on one screen for PHED West Bengal, with maintenance and complaint apps.</p></div>
-          <div class="tool"><p class="tag">Android</p><h3>Field apps</h3><p>A driver-tracking app for project vehicles and a household water-use survey app for field teams.</p></div>
           <div class="tool"><p class="tag">Systems</p><h3>Ledgers and workflows</h3><p>Sewer asset and customer ledgers with user manuals, and the document workflow register for a 16-person project team.</p></div>
         </div>
         <div class="stack" aria-label="Software used"><span>Python</span><span>SQL</span><span>Go</span><span>ArcGIS</span><span>AutoCAD</span><span>MS Project</span><span>Advanced Excel</span><span>SCADA / IoT</span></div>
       </div>
-      <figure class="panel dash" data-rv>
-        <div class="panel-head"><b>Progress S-curve</b><span class="tag">Illustrative data, not project figures</span></div>
-        <svg viewBox="0 0 520 300" role="img" aria-label="Sample dashboard chart: a planned progress S-curve from 0 to 100 percent over twelve months, and an actual curve drawn up to month eight. Illustrative data.">
-          <g class="ax"><line x1="52" y1="250" x2="500" y2="250"/><line x1="52" y1="145" x2="500" y2="145"/><line x1="52" y1="40" x2="500" y2="40"/><line x1="52" y1="40" x2="52" y2="250"/></g>
-          <g class="lb"><text x="44" y="254" text-anchor="end">0%</text><text x="44" y="149" text-anchor="end">50%</text><text x="44" y="44" text-anchor="end">100%</text>
-            <text x="52" y="268" text-anchor="middle">M1</text><text x="174" y="268" text-anchor="middle">M4</text><text x="296" y="268" text-anchor="middle">M7</text><text x="337" y="268" text-anchor="middle">M8</text><text x="418" y="268" text-anchor="middle">M10</text><text x="500" y="268" text-anchor="middle">M12</text></g>
-          <path class="pl" d="M52 250 C190 246 250 60 500 40"/>
-          <path class="ac" pathLength="1" d="M52 250 C150 248 215 190 337 128"/>
-          <circle class="end" cx="337" cy="128" r="6"/>
-          <g class="lgd"><line x1="70" y1="62" x2="100" y2="62" stroke="var(--muted)" stroke-width="2" stroke-dasharray="6 5"/><text x="108" y="66">PLANNED</text><line x1="70" y1="82" x2="100" y2="82" stroke="var(--water)" stroke-width="3.5"/><text x="108" y="86">ACTUAL</text></g>
-        </svg>
-      </figure>
+      <div class="demo" data-rv>
+        <div class="phone" aria-hidden="true">
+          <div class="hdr"><i></i>Household Survey<em>SYNCED</em></div>
+          <div class="fld">Ward<u style="width:48px"></u></div>
+          <div class="fld">House<u style="width:84px"></u></div>
+          <div class="fld">Residents<b>5</b></div>
+          <div class="fld">Photos<span><span class="th"></span><span class="th"></span><span class="th"></span></span></div>
+          <div class="fld">GPS<span class="ok">FIX &plusmn;3 m &#10003;</span></div>
+          <canvas id="survey"></canvas>
+          <div class="save">Save and next</div>
+        </div>
+        <div>
+          <p class="tag">Illustrative screens</p>
+          <h4>Survey app and progress dashboard</h4>
+          <p style="color:var(--muted);font-size:15px;margin:8px 0 14px">Field teams record each house with photos and a GPS fix, and every record lands on a live map. Names and house numbers stay hidden here, and the chart uses sample data, not project figures.</p>
+          <figure class="dash">
+            <svg viewBox="0 0 520 300" role="img" aria-label="Sample dashboard chart: a planned progress S-curve from 0 to 100 percent over twelve months, and an actual curve drawn up to month eight. Illustrative data.">
+              <g class="ax"><line x1="52" y1="250" x2="500" y2="250"/><line x1="52" y1="145" x2="500" y2="145"/><line x1="52" y1="40" x2="500" y2="40"/><line x1="52" y1="40" x2="52" y2="250"/></g>
+              <g class="lb"><text x="44" y="254" text-anchor="end">0%</text><text x="44" y="149" text-anchor="end">50%</text><text x="44" y="44" text-anchor="end">100%</text>
+                <text x="52" y="268" text-anchor="middle">M1</text><text x="174" y="268" text-anchor="middle">M4</text><text x="296" y="268" text-anchor="middle">M7</text><text x="418" y="268" text-anchor="middle">M10</text><text x="500" y="268" text-anchor="middle">M12</text></g>
+              <path class="pl" d="M52 250 C190 246 250 60 500 40"/>
+              <path class="ac" pathLength="1" d="M52 250 C150 248 215 190 337 128"/>
+              <circle class="end" cx="337" cy="128" r="6"/>
+              <g class="lgd"><line x1="70" y1="62" x2="100" y2="62" stroke="var(--muted)" stroke-width="2" stroke-dasharray="6 5"/><text x="108" y="66">PLANNED</text><line x1="70" y1="82" x2="100" y2="82" stroke="var(--water)" stroke-width="3.5"/><text x="108" y="86">ACTUAL</text></g>
+            </svg>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <div class="ai" data-rv>
+      <div class="ai-head">
+        <h3>How I use AI every day</h3>
+        <p>AI does the routine part faster. I stay responsible for every number and every word that goes out.</p>
+      </div>
+      <div class="ai-grid">
+        <div><span class="n">01</span><b>Draft</b><p>First drafts of letters, minutes and report sections, which I then edit and sign off.</p></div>
+        <div><span class="n">02</span><b>Check</b><p>A second pair of eyes on figures, dates and references before a document leaves my desk.</p></div>
+        <div><span class="n">03</span><b>Build</b><p>The apps, dashboards and 3D models above, built with AI coding tools instead of waiting for a software team.</p></div>
+        <div><span class="n">04</span><b>Explain</b><p>Short films and visuals, like the ones on this page, that make a complex programme easy to follow.</p></div>
+      </div>
     </div>
   </div>
 </section>
 
-<style>
-.quote{background:var(--ink);color:var(--paper);border-top:0}
-.quote blockquote{margin:0;max-width:900px}
-.quote p.q{font:600 clamp(30px,5vw,56px)/1.08 var(--display);text-transform:uppercase;text-wrap:balance}
-.quote p.q span{color:var(--marker)}
-.quote footer{margin-top:18px;padding:0;border:0;font:500 12px/1.6 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--paper);opacity:.75}
-</style>
 <section class="quote" aria-label="Recommendation">
   <div class="wrap" data-rv>
     <blockquote>
-      <p class="q">“One of the <span>highest levels of productivity</span>.”</p>
+      <p class="q">&ldquo;One of the <span>highest levels of productivity</span>.&rdquo;</p>
       <footer>Team Leader, ADB-TA Smart Water Management · letter of recommendation, November 2022</footer>
     </blockquote>
   </div>
 </section>
 
-<style>
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.skills h3{font-size:22px;text-transform:uppercase;padding-bottom:8px;border-bottom:2px solid var(--water);margin-bottom:10px}
-.skills ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.skills li{padding-left:16px;position:relative}
-.skills li::before{content:"";position:absolute;left:0;top:.72em;width:8px;height:1.5px;background:var(--marker)}
-@media (max-width:760px){.skills{grid-template-columns:1fr}}
-</style>
-<section id="skills">
+<section id="background">
   <div class="wrap">
-    <div class="sec-head"><h2>Skills</h2><p class="tag">Sheet 06 / 08</p></div>
+    <div class="sec-head">
+      <h2>Skills and <em>background</em></h2>
+      <p class="tag">IIT Roorkee · IIM Nagpur</p>
+    </div>
     <div class="skills" data-rv>
       <div><h3>Programme and contract</h3><ul><li>PMC for JICA, ADB and AfDB-funded projects</li><li>JICA SBD tendering and bid evaluation, FIDIC</li><li>Consultancy billing in INR, USD and JPY</li><li>Man-month and staffing control</li><li>Lender and ministry reporting</li><li>Stakeholder management: city, ministry, lender</li></ul></div>
       <div><h3>Water and sewerage</h3><ul><li>Sewer networks, interceptors and diversion works</li><li>STPs, pumping stations and rising mains</li><li>Water supply systems, WTPs and small dams</li><li>DPRs, population projection and design reports</li><li>Topographic, drone and condition surveys</li><li>River water-quality monitoring</li></ul></div>
       <div><h3>Digital and analytics</h3><ul><li>Python, SQL and Go for in-house tools</li><li>Dashboards and automated progress reporting</li><li>ArcGIS and GPS mapping</li><li>SCADA and IoT smart water systems</li><li>AutoCAD, MS Project, advanced Excel</li><li>Data visualisation and motion graphics</li></ul></div>
     </div>
-  </div>
-</section>
-
-<style>
-.bg{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px}
-.bg h3{font-size:22px;text-transform:uppercase;margin-bottom:12px}
-.row{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
-.row .yr{font:500 13px/1.7 var(--mono);color:var(--marker);font-variant-numeric:tabular-nums}
-.row b{font-weight:600}.row span{display:block;color:var(--muted);font-size:15px}
-.row.hl{border-top:2px solid var(--water)}
-.langs{margin-top:20px;color:var(--muted)}
-.langs b{color:var(--ink);font-weight:600}
-@media (max-width:760px){.bg{grid-template-columns:1fr}}
-</style>
-<section id="background">
-  <div class="wrap">
-    <div class="sec-head"><h2>Background</h2><p class="tag">Sheet 07 / 08</p></div>
-    <div class="bg" data-rv>
+    <div class="bg" data-rv style="margin-top:56px">
       <div>
         <h3>Education</h3>
         <div class="row hl"><p class="yr">2025 – 2027</p><div><b>Executive MBA, Indian Institute of Management Nagpur</b><span>Class of 2027 · hybrid programme, alongside the Nag River role</span></div></div>
@@ -703,45 +800,21 @@ figcaption{margin-top:6px;font-size:13px;color:var(--muted)}
         <div class="row"><p class="yr">IIT Roorkee</p><div><b>NSS volunteer teacher and festival coordinator</b><span>Free entrance coaching for village children · coordinator at Sankalp and Cognizance · inter-hostel foosball winner</span></div></div>
       </div>
     </div>
+    <div class="iwa" data-rv>
+      <img src="iwa-kigali-2023.jpg?v=3" width="1200" height="1100" loading="lazy" alt="Anuj Patel presenting on stage at the IWA Water and Development Congress in Kigali, with the conclusions slide on the screen behind him.">
+      <div>
+        <p class="tag">Kigali, Rwanda · December 2023</p>
+        <h3>On stage at the IWA Water and Development Congress</h3>
+        <p>I presented a paper on direct-feed networks for 24/7 water supply to an international audience of utilities, lenders and consultants, while on deputation in Rwanda.</p>
+      </div>
+    </div>
   </div>
 </section>
 
-<style>
-#fitness{--ride:#007A99;--walk:#B56A00}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #fitness{--ride:#1FA3C4;--walk:#C98718}}
-:root[data-theme="dark"] #fitness{--ride:#1FA3C4;--walk:#C98718}
-.fit-grid{display:grid;grid-template-columns:240px 1fr;border:1px solid var(--ink);background:var(--sheet)}
-.fit-grid>*{min-width:0}
-.fit-now{display:grid;grid-template-rows:1fr 1fr;border-right:1px solid var(--line)}
-.fit-now>div{padding:20px 22px;display:flex;flex-direction:column;justify-content:center}
-.fit-now>div+div{border-top:1px solid var(--line)}
-.fit-now b{font:700 52px/1 var(--display);font-variant-numeric:tabular-nums;margin-top:8px}
-.fit-now b small{font-size:22px;margin-left:5px;color:var(--muted)}
-.fit-now span{font-size:14px;color:var(--muted);margin-top:4px}
-.fit-now .tag i,.fit-tip i{display:inline-block;width:12px;height:3px;margin-right:7px;vertical-align:middle}
-.fit-plot{position:relative;padding:18px 16px 10px}
-.fit-plot svg{overflow:visible;outline-offset:3px;touch-action:pan-y}
-.fit-plot .gl{stroke:var(--line);stroke-width:1}
-.fit-plot .ax{font:11px var(--mono);fill:var(--muted)}
-.fit-plot .nm{font:600 17px var(--display);fill:var(--ink);letter-spacing:.02em;text-transform:uppercase}
-.fit-plot .nd{font:11px var(--mono);fill:var(--muted)}
-.fit-plot .cv{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.fit-plot .pt{stroke:var(--sheet);stroke-width:2}
-.fit-plot .xh{stroke:var(--muted);stroke-width:1}
-.fit-tip{position:absolute;top:10px;pointer-events:none;background:var(--ink);color:var(--paper);padding:9px 12px;font-size:13px;line-height:1.55;white-space:nowrap}
-.fit-tip b{display:block;font:600 16px/1.3 var(--display);text-transform:uppercase;letter-spacing:.03em}
-.fit-tab{margin-top:12px;font-size:14px;color:var(--muted)}
-.fit-tab summary{cursor:pointer}
-.fit-tab table{border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}
-.fit-tab th,.fit-tab td{padding:5px 22px 5px 0;text-align:right;border-bottom:1px solid var(--line);font-weight:400}
-.fit-tab th:first-child{text-align:left}
-.fit-tab thead th{font:500 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em}
-@media (max-width:760px){.fit-grid{grid-template-columns:1fr}.fit-now{grid-template-rows:none;grid-template-columns:1fr 1fr;border-right:0;border-bottom:1px solid var(--line)}.fit-now>div{padding:16px}.fit-now>div+div{border-top:0;border-left:1px solid var(--line)}.fit-now b{font-size:42px}.fit-plot{padding:14px 10px 8px}}
-</style>
 <section id="fitness" hidden>
   <div class="wrap">
     <div class="sec-head">
-      <h2>Off the clock: on the bike, on foot</h2>
+      <h2>Off the clock: <em>on the bike</em>, on foot</h2>
       <p class="tag" id="fit-upd"></p>
     </div>
     <div class="fit-grid">
@@ -753,177 +826,620 @@ figcaption{margin-top:6px;font-size:13px;color:var(--muted)}
   </div>
 </section>
 
-<style>
-.contact h2{font-size:clamp(38px,6.4vw,76px);max-width:15ch;margin-top:12px}
-.contact p.say{max-width:56ch;color:var(--muted);font-size:17px;margin-top:16px}
-.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--ink);margin-top:24px;max-width:720px}
-.links a{display:block;padding:18px 20px;text-decoration:none;color:var(--ink);background:var(--sheet);overflow-wrap:anywhere;transition:background .2s,color .2s}
-.links a+a{border-left:1px solid var(--ink)}
-.links a:hover{background:var(--water);color:var(--paper)}.links a:hover .tag{color:var(--paper)}
-.links b{display:block;font:500 16px/1.4 var(--mono);margin-top:8px}
-body>footer{padding:24px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
-@media (max-width:560px){.links{grid-template-columns:1fr}.links a+a{border-left:0;border-top:1px solid var(--ink)}}
-</style>
 <section class="contact" id="contact">
   <div class="wrap">
-    <p class="tag">Sheet 08 / 08 · water · sewerage · lender-funded programmes · digital delivery</p>
-    <h2>Working on water? Let's compare notes.</h2>
+    <p class="tag">Water · sewerage · lender-funded programmes · digital delivery</p>
+    <h2>Working on water? <span>Let's <em>compare notes</em>.</span></h2>
     <p class="say">I enjoy talking to people who build and run water infrastructure, whether you are a utility, a lender, a consultant or a contractor.</p>
     <div class="links">
       <a href="mailto:anujpateliitr@gmail.com"><span class="tag">Email</span><b>anujpateliitr@gmail.com</b></a>
-      <a href="https://www.linkedin.com/in/anujpateliitr"><span class="tag">LinkedIn</span><b>linkedin.com/in/anujpateliitr</b></a>
+      <a href="https://www.linkedin.com/in/anujpateliitr" rel="noopener"><span class="tag">LinkedIn</span><b>linkedin.com/in/anujpateliitr</b></a>
     </div>
   </div>
 </section>
-<footer><div class="wrap">Anuj Patel · Project descriptions use public, headline information only. Views are my own.</div></footer>
-
+</main>
+<footer><div class="wrap">Anuj Patel · Project descriptions use public, headline information only. Models and sample screens are illustrative. Views are my own.</div></footer>
 <script>
-(function(){
-"use strict";
-var RM=matchMedia("(prefers-reduced-motion: reduce)").matches,root=document.documentElement;
-var C={};
-function readColors(){var s=getComputedStyle(root);["paper","sheet","ink","muted","line","water","marker"].forEach(function(k){C[k]=s.getPropertyValue("--"+k).trim();});}
-readColors();
-var redraw=function(){};
-new MutationObserver(function(){readColors();redraw();}).observe(root,{attributes:true,attributeFilter:["data-theme"]});
-matchMedia("(prefers-color-scheme: dark)").addEventListener("change",function(){readColors();redraw();});
-function fit(cv,W,H){var w=cv.getBoundingClientRect().width||W,d=Math.min(window.devicePixelRatio||1,2);cv.width=Math.round(w*d);cv.height=Math.round(w*H/W*d);var c=cv.getContext("2d");c.setTransform(cv.width/W,0,0,cv.width/W,0,0);return c;}
-var vis={};
-function watch(el,key){vis[key]=true;if(!("IntersectionObserver" in window))return;new IntersectionObserver(function(e){vis[key]=e[0].isIntersecting;}).observe(el);}
-var $=function(id){return document.getElementById(id);};
+window.FILM_CH=[[0, "Hello"], [8.75, "The journey"], [26.99, "Rwanda"], [32.53, "Nag River"], [51.28, "Digital and AI"], [68.86, "In numbers"], [82.26, "Contact"]];window.FILM_DUR=89.46;
+</script>
+<script>
+/* Twin: an axonometric drawing of a made-up riverside city and the sewer system under it.
+   Illustrative only, not a map of any real place. draw() is a pure function of its state,
+   so the same code runs live on the web page and frame by frame in the film. */
+window.Twin = (function () {
+  "use strict";
+  var NX = 4, NY = 3, B = 2, R = 0.6, CW = NX * B + (NX + 1) * R, CH = NY * B + (NY + 1) * R, RW = 1.5, U0 = -1.6, U1 = 16.6;
+  function roadU(i) { return i * (B + R) + R / 2; }
+  function roadV(j) { return j * (B + R) + R / 2; }
+  function rivC(u) { return CH + 1.9 + 0.3 * Math.sin(u * 0.5 + 0.4); }
+  function icV(u) { return rivC(u) - RW / 2 - 0.62; }
+  function rng(seed) { var s = seed >>> 0; return function () { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+  function clamp(x) { return x < 0 ? 0 : x > 1 ? 1 : x; }
+  function smooth(x) { x = clamp(x); return x * x * (3 - 2 * x); }
+  function frac(x) { return x - Math.floor(x); }
 
-/* ---------- page chrome: theme, scroll bar, nav, reveals ---------- */
-$("theme").addEventListener("click",function(){var dark=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;root.dataset.theme=dark?"light":"dark";});
-var bar=$("bar");
-function onScroll(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?Math.min(100,scrollY/h*100):0)+"%";}
-addEventListener("scroll",onScroll,{passive:true});onScroll();
-if("IntersectionObserver" in window){
-  var links={};document.querySelectorAll(".top nav a").forEach(function(a){links[a.getAttribute("href").slice(1)]=a;});
-  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){for(var k in links)links[k].classList.toggle("on",k===e.target.id);}});},{rootMargin:"-45% 0px -50% 0px"});
-  document.querySelectorAll("section[id]").forEach(function(s){if(links[s.id])so.observe(s);});
-  var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("go");ro.unobserve(e.target);}});},{threshold:0.12});
-  document.querySelectorAll("[data-rv]").forEach(function(el){ro.observe(el);});
-}
-/* months on the current assignment keep counting */
-(function(){var n=new Date(),m=(n.getFullYear()-2024)*12+(n.getMonth()-10)+1;if(m<25||m>400)return;var vals=[m,13,9,36,24],mx=Math.max.apply(null,vals);$("nagm").textContent=m;document.querySelectorAll("#tbars .b i").forEach(function(i,k){i.style.setProperty("--w",(vals[k]/mx*100).toFixed(1)+"%");});})();
-
-/* ---------- hero: river interception schematic ---------- */
-var sys=$("sys"),SW=600,SH=440,sctx=fit(sys,SW,SH);
-var rv=function(x){return 322+26*Math.sin(x/90)+x*0.05;},IY=function(x){return rv(x)-38;};
-var DX=[95,180,265,350,435],STP={x:538,y:IY(500)-46},ILEN=512;
-function intPos(d){if(d<=450){var x=50+d;return[x,IY(x)];}var t=Math.min(1,(d-450)/62);return[500+(STP.x-500)*t,IY(500)+(STP.y-IY(500))*t];}
-function drainPos(i,s){var jy=IY(DX[i]);return[DX[i]+16*Math.sin(s*4+i*1.7)*(1-s),26+s*(jy-26)];}
-var P=[],acc={d:0,r:0,o:0},sT=0.6,CYC=18;
-function stepSys(dt,p){
-  acc.d+=dt;acc.r+=dt;acc.o+=dt;
-  while(acc.d>0.2){acc.d-=0.2;P.push({k:"d",i:Math.floor(Math.random()*5),s:0});}
-  while(acc.r>0.11){acc.r-=0.11;P.push({k:"r",x:-4,l:(Math.random()-.5)*14,dirty:false});}
-  if(p>=1){while(acc.o>0.16){acc.o-=0.16;P.push({k:"o",s:0});}}else acc.o=0;
-  for(var n=P.length-1;n>=0;n--){var q=P[n];
-    if(q.k==="d"){q.s+=dt*0.36;if(q.s>=1){if(p>=1){q.k="i";q.d=DX[q.i]-50;}else{q.k="t";q.s=0;}}}
-    else if(q.k==="t"){q.s+=dt*2.4;if(q.s>=1){q.k="r";q.x=DX[q.i]+10;q.l=(Math.random()-.5)*14;q.dirty=true;}}
-    else if(q.k==="r"){q.x+=dt*72;if(q.x>SW+6)P.splice(n,1);}
-    else if(q.k==="i"){q.d+=dt*120;if(q.d>=ILEN)P.splice(n,1);}
-    else if(q.k==="o"){q.s+=dt*1.3;if(q.s>=1){q.k="r";q.x=586;q.l=(Math.random()-.5)*14;q.dirty=false;}}
+  /* ---------- colours ---------- */
+  function rgb(c) {
+    if (c.charAt(0) === "#") { if (c.length === 4) c = "#" + c[1] + c[1] + c[2] + c[2] + c[3] + c[3]; return [parseInt(c.slice(1, 3), 16), parseInt(c.slice(3, 5), 16), parseInt(c.slice(5, 7), 16)]; }
+    var m = c.match(/[\d.]+/g); return [+m[0], +m[1], +m[2]];
   }
-}
-var lastP=0;
-function drawSys(p,fade,t){
-  lastP=p;var c=sctx,i,x;c.clearRect(0,0,SW,SH);c.globalAlpha=fade;
-  c.lineWidth=1;c.strokeStyle=C.line;
-  for(var gx=34;gx<500;gx+=46)for(var gy=34;gy<IY(gx)-34;gy+=34){c.strokeRect(gx,gy,30,20);}
-  c.font="500 11px 'IBM Plex Mono',monospace";c.fillStyle=C.muted;c.textAlign="left";
-  c.fillText("CITY",14,22);c.fillText("RIVER",14,rv(14)+34);
-  c.strokeStyle=C.water;c.globalAlpha=fade*0.2;c.lineWidth=24;c.lineCap="butt";c.beginPath();for(x=0;x<=SW;x+=10){x?c.lineTo(x,rv(x)):c.moveTo(x,rv(x));}c.stroke();
-  c.globalAlpha=fade;c.lineWidth=1.3;c.strokeStyle=C.muted;
-  for(i=0;i<5;i++){c.beginPath();for(var s=0;s<=1.001;s+=0.05){var a=drainPos(i,s);s?c.lineTo(a[0],a[1]):c.moveTo(a[0],a[1]);}
-    if(p<1){c.lineTo(DX[i]+10,rv(DX[i]+10)-10);}c.stroke();}
-  if(p>0){var dd=p*ILEN;c.strokeStyle=C.ink;c.lineWidth=3.5;c.beginPath();for(var d=0;d<=dd;d+=6){var b=intPos(d);d?c.lineTo(b[0],b[1]):c.moveTo(b[0],b[1]);}var e=intPos(dd);c.lineTo(e[0],e[1]);c.stroke();
-    c.fillStyle=C.sheet;c.lineWidth=1.5;for(i=0;i<5;i++){if(dd>=DX[i]-50){c.fillRect(DX[i]-5,IY(DX[i])-5,10,10);c.strokeRect(DX[i]-5,IY(DX[i])-5,10,10);}}
-    if(p>0.25){c.fillStyle=C.ink;c.fillText("INTERCEPTOR SEWER",52,IY(52)-12);}
+  function mix(a, b, t) { a = rgb(a); b = rgb(b); return "rgb(" + Math.round(a[0] + (b[0] - a[0]) * t) + "," + Math.round(a[1] + (b[1] - a[1]) * t) + "," + Math.round(a[2] + (b[2] - a[2]) * t) + ")"; }
+  function al(c, a) { c = rgb(c); return "rgba(" + c[0] + "," + c[1] + "," + c[2] + "," + a + ")"; }
+  var DARK = { bg: "#071319", sheet: "#12303A", ink: "#E6F0EC", muted: "#8DA5A7", line: "#27434D", water: "#4CC9DC", marker: "#F2B24A", sludge: "#C28A3E", soil: "#0B1D25" };
+  var LIGHT = { bg: "#EDF1EE", sheet: "#F8FAF8", ink: "#13272C", muted: "#52666A", line: "#C3CEC9", water: "#0B6B80", marker: "#B56A00", sludge: "#A9742A", soil: "#DDE5E0" };
+
+  /* ---------- the made-up city ---------- */
+  var BLD = [], TREES = [], BANK = [];
+  (function () {
+    var r = rng(29), i, j, q, a, b, m = 0.16;
+    for (i = 0; i < NX; i++) for (j = 0; j < NY; j++) {
+      var u0 = R + i * (B + R), v0 = R + j * (B + R), k = r(), blk = i * NY + j;
+      if (k < 0.24) {
+        BLD.push({ u: u0 + m, v: v0 + m, w: B - 2 * m, d: B - 2 * m, h: 0.32, blk: blk });
+        var tw = 0.72 + r() * 0.2, tu = u0 + m + 0.14 + r() * (B - 2 * m - tw - 0.28), tv = v0 + m + 0.14 + r() * (B - 2 * m - tw - 0.28);
+        BLD.push({ u: tu, v: tv, w: tw, d: tw, h: 1.7 + r() * 1.3, z: 0.32, blk: blk, tower: 1 });
+      } else if (k < 0.52) {
+        var hz = r() < 0.5;
+        for (q = 0; q < 2; q++) {
+          var h = 0.6 + r() * 0.9, half = B / 2 - m - 0.07, off = q * (B / 2 - m / 2 + 0.03);
+          BLD.push(hz ? { u: u0 + m, v: v0 + m + off, w: B - 2 * m, d: half, h: h, blk: blk } : { u: u0 + m + off, v: v0 + m, w: half, d: B - 2 * m, h: h, blk: blk });
+        }
+      } else if (k < 0.64) {
+        for (q = 0; q < 8; q++) TREES.push({ u: u0 + 0.28 + r() * (B - 0.56), v: v0 + 0.28 + r() * (B - 0.56), s: 0.1 + r() * 0.06 });
+        BLD.push({ u: u0 + B - 0.9, v: v0 + 0.22, w: 0.62, d: 0.62, h: 0.38, blk: blk });
+      } else {
+        for (a = 0; a < 2; a++) for (b = 0; b < 2; b++) {
+          if (r() < 0.1) continue;
+          var w = B / 2 - m - 0.07;
+          BLD.push({ u: u0 + m + a * (B / 2 - m / 2 + 0.03), v: v0 + m + b * (B / 2 - m / 2 + 0.03), w: w, d: w, h: 0.42 + r() * r() * 1.7, blk: blk });
+        }
+      }
+    }
+    for (q = 0; q < 24; q++) { var tu2 = 0.2 + q * (CW - 0.4) / 23; BANK.push({ u: tu2, v: icV(tu2) - 0.3 + (r() - 0.5) * 0.1, s: 0.09 + r() * 0.05 }); }
+  })();
+  var SU = CW + 0.9, SV = CH - 3.9;                       /* treatment plant compound */
+  var STP = {
+    pad: { u: SU, v: SV, w: 3.7, d: 3.9 },
+    inlet: { u: SU + 0.25, v: SV + 2.95, w: 0.7, d: 0.6, h: 0.34 },
+    aer: [{ u: SU + 0.3, v: SV + 0.35, w: 1.45, d: 0.62, h: 0.26 }, { u: SU + 0.3, v: SV + 1.15, w: 1.45, d: 0.62, h: 0.26 }],
+    cla: [{ u: SU + 2.75, v: SV + 0.95, r: 0.64, h: 0.24 }, { u: SU + 2.75, v: SV + 2.6, r: 0.64, h: 0.24 }],
+    house: { u: SU + 1.25, v: SV + 2.2, w: 0.95, d: 0.6, h: 0.62 },
+    out: [[SU + 3.39, SV + 2.6], [SU + 3.75, SV + 3.3], [SU + 3.85, rivC(SU + 3.85) - RW / 2 + 0.12]]
+  };
+  /* pipes: every path is a polyline of [u,v] with its running length */
+  function path(pts) { var L = [0], i; for (i = 1; i < pts.length; i++) L.push(L[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1])); return { p: pts, L: L, len: L[L.length - 1] }; }
+  function at(pa, d) {
+    d = Math.max(0, Math.min(pa.len, d)); var i = 1; while (i < pa.L.length - 1 && pa.L[i] < d) i++;
+    var a = pa.p[i - 1], b = pa.p[i], f = (d - pa.L[i - 1]) / ((pa.L[i] - pa.L[i - 1]) || 1); return [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f];
   }
-  var on=p>=1;c.globalAlpha=fade*(on?1:0.35);c.strokeStyle=on?C.ink:C.muted;c.lineWidth=1.5;c.setLineDash(on?[]:[4,4]);
-  c.strokeRect(STP.x-38,STP.y-24,84,48);
-  [[-16,0],[22,0]].forEach(function(o,j){c.beginPath();c.arc(STP.x+o[0],STP.y+o[1],14,0,6.283);c.stroke();
-    if(on){var an=t*1.4+j*1.6;c.beginPath();c.moveTo(STP.x+o[0]-14*Math.cos(an),STP.y+o[1]-14*Math.sin(an));c.lineTo(STP.x+o[0]+14*Math.cos(an),STP.y+o[1]+14*Math.sin(an));c.stroke();}});
-  c.setLineDash([]);
-  if(on){c.strokeStyle=C.water;c.lineWidth=2;c.beginPath();c.moveTo(STP.x+30,STP.y+24);c.lineTo(586,rv(586)-10);c.stroke();}
-  c.fillStyle=on?C.ink:C.muted;c.textAlign="right";c.fillText("TREATMENT PLANT",STP.x+46,STP.y-32);c.textAlign="left";
-  c.globalAlpha=fade;
-  for(var n=0;n<P.length;n++){var q=P[n],px,py,dirty=true;
-    if(q.k==="d"){var u=drainPos(q.i,q.s);px=u[0];py=u[1];}
-    else if(q.k==="t"){px=DX[q.i]+10*q.s;py=IY(DX[q.i])+(rv(DX[q.i]+10)-IY(DX[q.i]))*q.s;}
-    else if(q.k==="r"){px=q.x;py=rv(q.x)+q.l*0.6;dirty=q.dirty;}
-    else if(q.k==="i"){var v=intPos(q.d);px=v[0];py=v[1];}
-    else{px=STP.x+30+(586-STP.x-30)*q.s;py=STP.y+24+(rv(586)-STP.y-24)*q.s;dirty=false;}
-    c.fillStyle=dirty?C.marker:C.water;c.beginPath();c.arc(px,py,dirty?2.4:2.1,0,6.283);c.fill();}
-  c.globalAlpha=1;
-}
-var caps=["Before: city drains carry sewage straight into the river.","Intercept: a sewer laid along the bank picks up every drain before it reaches the water.","Treat and return: flows go to the treatment plant and clean water goes back to the river. Schematic only."];
-var sbar=$("sysbar").children,capEl=$("syscap"),lastPh=-1;
-function setPhase(k){if(k===lastPh)return;lastPh=k;for(var i=0;i<3;i++)sbar[i].classList.toggle("on",i===k);capEl.textContent=caps[k];}
-function sysFrame(dt){
-  sT+=dt;if(sT>=CYC){sT=0;P=P.filter(function(q){return q.k!=="i"&&q.k!=="o"&&!(q.k==="r"&&!q.dirty&&q.x>580);});}
-  var p=sT<5.5?0:sT<8.5?(sT-5.5)/3:1;
-  setPhase(sT<5.5?0:sT<8.5?1:2);
-  stepSys(dt,p);drawSys(p,Math.min(1,sT/0.5,(CYC-sT)/0.5),sT);
-}
-(function prefill(){var p=RM?1:0;for(var i=0;i<140;i++)stepSys(0.05,p);if(RM){setPhase(2);drawSys(1,1,0);}else drawSys(0,1,0);})();
-watch(sys,"sys");
+  var COL = [], TAIL = [], LAT = [], IC, OUT = path(STP.out), i, j;
+  for (i = 0; i <= NX; i++) {
+    var cu = roadU(i);
+    COL.push(path([[cu, 0.35], [cu, icV(cu)]]));
+    TAIL.push(path([[cu, icV(cu)], [cu, rivC(cu) - RW / 2 + 0.12]]));
+  }
+  for (j = 0; j <= NY; j++) for (i = 0; i < NX; i++) {
+    var ua = roadU(i), ub = roadU(i + 1), um = (ua + ub) / 2, vv = roadV(j);
+    LAT.push(path([[um, vv], [ua, vv]])); LAT.push(path([[um, vv], [ub, vv]]));
+  }
+  (function () { var p = [], u; for (u = 0.3; u <= CW + 0.31; u += 0.4) p.push([u, icV(u)]); p.push([SU - 0.05, icV(CW + 0.3) - 0.25]); p.push([SU + 0.2, SV + 3.6]); p.push([SU + 0.6, SV + 3.4]); IC = path(p); })();
+  var ICJ = [];
+  (function () { /* how far along the interceptor each drain joins it */
+    for (var k = 0; k < COL.length; k++) { var best = 0, bd = 1e9; for (var d = 0; d <= IC.len; d += 0.05) { var q = at(IC, d), e = Math.abs(q[0] - roadU(k)); if (e < bd) { bd = e; best = d; } } ICJ[k] = best; }
+  })();
 
-/* ---------- career reel ---------- */
-var SC=[
- {when:"Jul 2017 to Jul 2019",place:"Gurugram, India",fund:"",title:"Ridobiko",role:"Digital Marketing Head",big:"2 yrs",lab:"inside a startup, learning data and the web",li:["Led SEO, social media, campaigns and web analytics for a bike-rental startup.","Picked up the habit that stayed: if a tool is missing, build it."]},
- {when:"Dec 2019 to Nov 2022",place:"Kolkata, India",fund:"ADB",title:"Smart Water Management",role:"Water Supply Engineer, for PHED West Bengal",big:"3 yrs",lab:"on a live-data water system",li:["Live data from treatment plants, tanks and networks into one O&M control room.","Site surveys for sensor locations, then requirements through to implementation.","Maintenance, customer and complaint apps, plus flood early-warning work."]},
- {when:"Dec 2022 to Aug 2023",place:"Madurai and Kolkata, India",fund:"ADB",title:"Sewerage and water supply design",role:"Design Engineer",big:"2",lab:"detailed project reports",li:["Madurai sewerage DPR for TNUIFSL: surveys, projections and design reports.","Water supply DPR and tender documents for DRDO, Kolkata."]},
- {when:"Aug 2023 to Sep 2024",place:"Kigali, Rwanda",fund:"AfDB",title:"Busogwe Water Supply & Bishya Dam",role:"Design support, then Project Manager from March 2024",big:"13 mo",lab:"on deputation in Rwanda",li:["Studies and designs for a water supply system and a raw-water dam, for WASAC.","Main client contact, with a team split across India and Rwanda.","Presented at the IWA Water and Development Congress, Kigali, December 2023."]},
- {when:"Nov 2024 to present",place:"Nagpur, India",fund:"JICA",title:"Pollution Abatement of River Nag",role:"Project Manager (TCE, lead partner)",big:"₹1,927 Cr",lab:"sewerage programme, 5 packages",li:["Tendering support under JICA procedures, contract, staffing and billing.","Monthly and quarterly reporting to NMC, NRCD and JICA without a missed month.","Executive MBA at IIM Nagpur alongside, class of 2027."]}];
-var MX=[70,291,566,628,741,940],cur=0,el=0,DUR=7,playing=!RM;
-var scene=$("scene"),mhs=document.querySelectorAll(".mh"),mk=$("mk"),prog=$("prog"),btn=$("playbtn");
-function show(k,animate){cur=k;el=0;var s=SC[k];
-  $("sc-when").textContent=s.when;$("sc-place").textContent=s.place;var f=$("sc-fund");f.hidden=!s.fund;f.textContent=s.fund;
-  $("sc-title").textContent=s.title;$("sc-role").textContent=s.role;$("sc-big").textContent=s.big;$("sc-biglab").textContent=s.lab;
-  var ul=$("sc-list");ul.textContent="";s.li.forEach(function(t){var li=document.createElement("li");li.textContent=t;ul.appendChild(li);});
-  $("sc-n").textContent="0"+(k+1)+" / 05";
-  mhs.forEach(function(m){m.classList.toggle("on",+m.dataset.k===k);});
-  if(animate&&!RM){scene.classList.remove("in");void scene.offsetWidth;scene.classList.add("in");}
-  placeMarker();if(RM||!playing)drawRoute(1);}
-function placeMarker(){var f=Math.min(1,el/DUR),x=MX[cur]+(MX[cur+1]-MX[cur])*f;mk.setAttribute("cx",x);mk.setAttribute("cy",158+(x-70)*0.05);prog.style.width=((cur+f)/5*100)+"%";}
-mhs.forEach(function(m){var go=function(){show(+m.dataset.k,true);};m.addEventListener("click",go);m.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();go();}});});
-btn.textContent=playing?"Pause":"Play";
-btn.addEventListener("click",function(){playing=!playing;btn.textContent=playing?"Pause":"Play";});
+  function fitCam(W, H, o) {
+    o = o || {}; var cam = { yaw: o.yaw == null ? 30 : o.yaw, pitch: o.pitch == null ? 34 : o.pitch, cu: 7.3, cv: 5.6, ox: 0, oy: 0, scale: 1 };
+    var th = cam.yaw * Math.PI / 180, ph = cam.pitch * Math.PI / 180, c = Math.cos(th), s = Math.sin(th), lift = o.lift == null ? 1 : o.lift, LZ = 3.3 * lift;
+    var pts = [[U0, -0.5, 0], [U1, -0.5, 0], [U0, CH + 3.6, 0], [U1, CH + 3.6, 0], [0, 0, LZ + 3.2], [CW, 0, LZ + 3.2], [0, CH, LZ], [CW, CH, LZ]], x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+    pts.forEach(function (p) { var du = p[0] - cam.cu, dv = p[1] - cam.cv, x = du * c - dv * s, y = (du * s + dv * c) * Math.sin(ph) - p[2] * Math.cos(ph); x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); });
+    var pad = o.pad == null ? 0.04 : o.pad;
+    cam.scale = Math.min(W * (1 - 2 * pad) / (x1 - x0), H * (1 - 2 * pad) / (y1 - y0));
+    cam.ox = W / 2 - (x0 + x1) / 2 * cam.scale; cam.oy = H / 2 - (y0 + y1) / 2 * cam.scale;
+    return cam;
+  }
 
-/* route chart: graticule and cities only, no borders drawn */
-var route=$("route"),RW=520,RH=380,rctx=fit(route,RW,RH);
-var px=function(lon){return 34+(lon-24)/(96-24)*(RW-68);},py=function(lat){return 26+(36-lat)/(36+8)*(RH-56);};
-var CT=[{n:"Roorkee",s:"IIT",lat:29.87,lon:77.89,dx:10,dy:-8,al:"left"},{n:"Gurugram",s:"",lat:28.46,lon:77.03,dx:-10,dy:14,al:"right"},{n:"Kolkata",s:"",lat:22.57,lon:88.36,dx:0,dy:-12,al:"center"},{n:"Madurai",s:"",lat:9.93,lon:78.12,dx:10,dy:4,al:"left"},{n:"Kigali",s:"Rwanda",lat:-1.95,lon:30.06,dx:10,dy:-10,al:"left"},{n:"Nagpur",s:"",lat:21.15,lon:79.09,dx:-10,dy:16,al:"right"}];
-function arcPts(a,b,f){var x1=px(a.lon),y1=py(a.lat),x2=px(b.lon),y2=py(b.lat),mx=(x1+x2)/2,my=(y1+y2)/2,dx=x2-x1,dy=y2-y1,cx=mx-dy*0.2,cy=my+dx*0.2-Math.abs(dx)*0.12,o=[];
-  for(var t=0;t<=f+0.0001;t+=0.04){var u=1-t;o.push([u*u*x1+2*u*t*cx+t*t*x2,u*u*y1+2*u*t*cy+t*t*y2]);}return o;}
-var lastF=0;
-function drawRoute(f){lastF=f;var c=rctx,i;c.clearRect(0,0,RW,RH);
-  c.lineWidth=1;c.font="10px 'IBM Plex Mono',monospace";c.fillStyle=C.muted;
-  for(var lo=30;lo<=90;lo+=10){c.strokeStyle=C.line;c.beginPath();c.moveTo(px(lo),py(36));c.lineTo(px(lo),py(-8));c.stroke();c.textAlign="center";c.fillText(lo+"°E",px(lo),RH-12);}
-  for(var la=30;la>=0;la-=10){c.strokeStyle=la===0?C.muted:C.line;c.setLineDash(la===0?[5,4]:[]);c.beginPath();c.moveTo(px(24),py(la));c.lineTo(px(96),py(la));c.stroke();c.setLineDash([]);c.textAlign="left";c.fillText(la===0?"EQUATOR":la+"°N",px(24)+4,py(la)-4);}
-  for(i=0;i<=cur;i++){var pts=arcPts(CT[i],CT[i+1],i===cur?f:1);c.strokeStyle=i===cur?C.marker:C.water;c.lineWidth=i===cur?2.5:1.5;c.globalAlpha=i===cur?1:0.6;c.beginPath();pts.forEach(function(p,j){j?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]);});c.stroke();c.globalAlpha=1;
-    if(i===cur&&f<1&&pts.length){var h=pts[pts.length-1];c.fillStyle=C.marker;c.beginPath();c.arc(h[0],h[1],4,0,6.283);c.fill();}}
-  CT.forEach(function(ct,j){var x=px(ct.lon),y=py(ct.lat),seen=j<=cur||(j===cur+1&&f>=1),here=j===cur+1&&f>=1;
-    c.lineWidth=1.5;c.strokeStyle=seen?C.ink:C.line;c.fillStyle=here?C.marker:seen?C.ink:C.sheet;c.beginPath();c.arc(x,y,here?6:4,0,6.283);c.fill();c.stroke();
-    if(here&&!RM&&playing){var r=8+6*((el*0.9)%1);c.globalAlpha=1-((el*0.9)%1);c.strokeStyle=C.marker;c.beginPath();c.arc(x,y,r,0,6.283);c.stroke();c.globalAlpha=1;}
-    if(seen){c.textAlign=ct.al;c.fillStyle=here?C.marker:C.ink;c.font=(here?"600 17px":"600 14px")+" 'Barlow Condensed','Arial Narrow',sans-serif";c.fillText((ct.n+(ct.s?" · "+ct.s:"")).toUpperCase(),x+ct.dx,y+ct.dy);}});
-  c.textAlign="right";c.font="10px 'IBM Plex Mono',monospace";c.fillStyle=C.muted;c.fillText("WHERE THE WORK HAS BEEN",RW-14,18);
-}
-drawRoute(RM?1:0);watch(route,"reel");
-redraw=function(){if(RM){drawSys(1,1,0);drawRoute(1);}else{drawSys(lastP,1,sT);drawRoute(lastF);}};
+  function draw(ctx, W, H, st) {
+    var C = st.C || DARK, t = st.t || 0, lift = smooth(st.lift || 0), built = clamp(st.built || 0), divert = clamp(st.divert || 0), treat = clamp(st.treat || 0);
+    var cam = st.cam, th = cam.yaw * Math.PI / 180, ph = cam.pitch * Math.PI / 180, c = Math.cos(th), s = Math.sin(th), sp = Math.sin(ph), cp = Math.cos(ph), k = cam.scale, LZ = 3.3 * lift;
+    var fs = st.font || 1, glow = st.glow == null ? 1 : st.glow, i, j, q;
+    function P(u, v, z) { var du = u - cam.cu, dv = v - cam.cv; return [cam.ox + (du * c - dv * s) * k, cam.oy + (du * s + dv * c) * sp * k - (z || 0) * cp * k]; }
+    function depth(u, v) { return (u - cam.cu) * s + (v - cam.cv) * c; }
+    function poly(pts, fill, stroke, lw) {
+      ctx.beginPath(); for (var n = 0; n < pts.length; n++) n ? ctx.lineTo(pts[n][0], pts[n][1]) : ctx.moveTo(pts[n][0], pts[n][1]); ctx.closePath();
+      if (fill) { ctx.fillStyle = fill; ctx.fill(); } if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = lw || 1; ctx.stroke(); }
+    }
+    function line(a, b, col, lw, dash) { ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.strokeStyle = col; ctx.lineWidth = lw || 1; ctx.setLineDash(dash || []); ctx.stroke(); ctx.setLineDash([]); }
+    function pline(pa, z, d0, d1, col, lw, dash) {
+      if (d1 <= d0) return; ctx.beginPath(); var a = at(pa, d0), p = P(a[0], a[1], z); ctx.moveTo(p[0], p[1]);
+      for (var n = 0; n < pa.L.length; n++) if (pa.L[n] > d0 && pa.L[n] < d1) { p = P(pa.p[n][0], pa.p[n][1], z); ctx.lineTo(p[0], p[1]); }
+      a = at(pa, d1); p = P(a[0], a[1], z); ctx.lineTo(p[0], p[1]);
+      ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.setLineDash(dash || []); ctx.stroke(); ctx.setLineDash([]); ctx.lineCap = "butt";
+    }
+    function dot(p, r, col, a) {
+      if (a <= 0.01) return;
+      if (glow) { ctx.globalAlpha = a * 0.22; ctx.fillStyle = col; ctx.beginPath(); ctx.arc(p[0], p[1], r * 2.6, 0, 6.2832); ctx.fill(); }
+      ctx.globalAlpha = a; ctx.fillStyle = col; ctx.beginPath(); ctx.arc(p[0], p[1], r, 0, 6.2832); ctx.fill(); ctx.globalAlpha = 1;
+    }
+    function ell(u, v, z, r, fill, stroke, lw) { var p = P(u, v, z); ctx.beginPath(); ctx.ellipse(p[0], p[1], r * k, r * k * sp, 0, 0, 6.2832); if (fill) { ctx.fillStyle = fill; ctx.fill(); } if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = lw || 1; ctx.stroke(); } }
+    var pr = Math.max(1.3, k * 0.052);                     /* particle radius */
+    var dv_ = COL.map(function (_, n) { return smooth(divert * 1.9 - n * 0.22); });   /* how far each drain is diverted */
 
-/* ---------- loop ---------- */
-var last=performance.now();
-function loop(now){var dt=Math.min(0.05,(now-last)/1000);last=now;
-  if(vis.sys)sysFrame(dt);
-  if(vis.reel){if(playing){el+=dt;if(el>=DUR)show((cur+1)%5,true);}placeMarker();drawRoute(playing?Math.min(1,el/1.4):1);}
-  requestAnimationFrame(loop);}
-if(!RM)requestAnimationFrame(loop);
-var rz;addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(function(){sctx=fit(sys,SW,SH);rctx=fit(route,RW,RH);redraw();},150);});
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){if(RM)drawRoute(1);});
+    /* 1. drawing-board grid */
+    ctx.lineWidth = 1;
+    for (q = Math.ceil(U0); q <= U1; q += 1) line(P(q, -1.2, 0), P(q, CH + 4.2, 0), al(C.line, 0.33));
+    for (q = -1; q <= CH + 4; q += 1) line(P(U0, q, 0), P(U1, q, 0), al(C.line, 0.33));
+
+    /* 2. river: clean upstream of the first live outfall, murky below it */
+    var seg = 0.5, u;
+    for (u = U0; u < U1; u += seg) {
+      var dirt = 0; for (i = 0; i < COL.length; i++) if (roadU(i) < u + seg * 0.5) dirt = Math.max(dirt, 1 - dv_[i]);
+      var edge = Math.min(1, (u - U0) / 1.5, (U1 - u) / 1.5);
+      poly([P(u, rivC(u) - RW / 2, 0), P(u + seg + 0.02, rivC(u + seg) - RW / 2, 0), P(u + seg + 0.02, rivC(u + seg) + RW / 2, 0), P(u, rivC(u) + RW / 2, 0)], al(mix(C.water, C.sludge, dirt), (0.2 + 0.1 * dirt) * edge));
+    }
+    for (q = -1; q <= 1; q += 2) { ctx.beginPath(); for (u = U0; u <= U1; u += 0.4) { var b = P(u, rivC(u) + q * RW / 2, 0); u === U0 ? ctx.moveTo(b[0], b[1]) : ctx.lineTo(b[0], b[1]); } ctx.strokeStyle = al(C.muted, 0.55); ctx.lineWidth = 1; ctx.stroke(); }
+    for (i = 0; i < 64; i++) {
+      var ru = U0 + frac(t * 0.075 + i * 0.6180339) * (U1 - U0), off = (frac(i * 0.754877) - 0.5) * RW * 0.78, rd = 0;
+      for (j = 0; j < COL.length; j++) if (roadU(j) < ru) rd = Math.max(rd, 1 - dv_[j]);
+      dot(P(ru, rivC(ru) + off, 0), pr * 0.9, mix(C.water, C.sludge, rd), Math.min(1, (ru - U0) / 1.2, (U1 - ru) / 1.2) * 0.9);
+    }
+
+    /* 3. ground under the lifted city, and the lifted street plate */
+    var slab = [P(0, 0, LZ), P(CW, 0, LZ), P(CW, CH, LZ), P(0, CH, LZ)];
+    if (lift > 0.01) {
+      poly([P(0, 0, 0), P(CW, 0, 0), P(CW, CH, 0), P(0, CH, 0)], al(C.soil, 0.55 * lift), al(C.muted, 0.5 * lift), 1);
+      ctx.setLineDash([3, 5]); [[0, 0], [CW, 0], [CW, CH], [0, CH]].forEach(function (e) { line(P(e[0], e[1], 0), P(e[0], e[1], LZ), al(C.muted, 0.5 * lift), 1, [3, 5]); });
+    }
+    poly(slab, al(C.sheet, 0.9 - 0.72 * lift), al(C.ink, 0.5), 1.2);
+    if (lift > 0.01) { var th2 = 0.13; poly([P(0, CH, LZ), P(CW, CH, LZ), P(CW, CH, LZ - th2), P(0, CH, LZ - th2)], al(C.sheet, 0.5), al(C.ink, 0.4), 1); poly([P(CW, 0, LZ), P(CW, CH, LZ), P(CW, CH, LZ - th2), P(CW, 0, LZ - th2)], al(C.sheet, 0.35), al(C.ink, 0.4), 1); }
+    for (i = 0; i < NX; i++) for (j = 0; j < NY; j++) { var bu = R + i * (B + R), bv = R + j * (B + R); poly([P(bu, bv, LZ), P(bu + B, bv, LZ), P(bu + B, bv + B, LZ), P(bu, bv + B, LZ)], null, al(C.line, 0.9), 1); }
+
+    /* 4. sewers. On the street plate they are dashed (buried); on the ground below they are solid. */
+    var pa = 0.5 + 0.5 * lift, dash = lift < 0.5 ? [5, 4] : [];
+    LAT.forEach(function (l) { pline(l, 0, 0, l.len, al(C.muted, 0.75 * pa), 1.2, dash); });
+    COL.forEach(function (l) { pline(l, 0, 0, l.len, al(C.ink, 0.8 * pa), 2, dash); });
+    TAIL.forEach(function (l, n) { pline(l, 0, 0, l.len, al(C.sludge, 0.85 * (1 - dv_[n]) + 0.12), 2, [4, 3]); });
+    if (built > 0) {
+      pline(IC, 0, 0, IC.len * built, al(C.bg, 0.9), Math.max(5, k * 0.2));
+      pline(IC, 0, 0, IC.len * built, C.ink, Math.max(3, k * 0.12));
+      if (built < 1) dot(P.apply(null, at(IC, IC.len * built).concat([0])), pr * 2.2, C.marker, 1);
+    } else pline(IC, 0, 0, IC.len, al(C.muted, 0.35), 1.2, [2, 6]);
+    for (i = 0; i <= NX; i++) {
+      for (j = 0; j <= NY; j++) ell(roadU(i), roadV(j), 0, 0.11, C.sheet, al(C.ink, 0.75 * pa + 0.2), 1);
+      if (IC.len * built >= ICJ[i]) ell(roadU(i), icV(roadU(i)), 0, 0.15, C.sheet, C.ink, 1.6);
+    }
+    /* flows */
+    LAT.forEach(function (l, n) { for (q = 0; q < 2; q++) dot(P.apply(null, at(l, frac(t * 0.42 + q / 2 + n * 0.37) * l.len).concat([0])), pr * 0.8, C.sludge, 0.85 * pa); });
+    COL.forEach(function (l, n) { for (q = 0; q < 8; q++) dot(P.apply(null, at(l, frac(t * 0.12 + q / 8 + n * 0.29) * l.len).concat([0])), pr, C.sludge, 0.95); });
+    TAIL.forEach(function (l, n) { for (q = 0; q < 3; q++) dot(P.apply(null, at(l, frac(t * 0.7 + q / 3 + n * 0.31) * l.len).concat([0])), pr, C.sludge, 0.95 * (1 - dv_[n])); });
+    if (built >= 1) for (q = 0; q < 34; q++) {
+      var src = q % COL.length, dd = ICJ[src] + frac(t * 0.11 + q * 0.6180339) * (IC.len - ICJ[src]);
+      dot(P.apply(null, at(IC, dd).concat([0])), pr, C.marker, 0.95 * dv_[src]);
+    }
+
+    /* 5. house connections, seen once the city is lifted */
+    if (lift > 0.04) BLD.forEach(function (bd, n) {
+      if (bd.tower) return;
+      var hu = bd.u + bd.w / 2, hv = bd.v + bd.d / 2, show = smooth((st.conn == null ? 1 : st.conn) * 1.6 - frac(n * 0.6180339) * 0.6) * lift;
+      if (show < 0.02) return;
+      var ru2 = roadU(Math.round((hu - R / 2) / (B + R))), rv2 = roadV(Math.round((hv - R / 2) / (B + R)));
+      var toU = Math.abs(hu - ru2) < Math.abs(hv - rv2), e = toU ? [ru2, hv] : [hu, rv2];
+      line(P(hu, hv, LZ), P(hu, hv, 0), al(C.water, 0.55 * show), 1, [2, 4]);
+      line(P(hu, hv, 0), P(e[0], e[1], 0), al(C.water, 0.8 * show), 1.2);
+      dot(P(hu, hv, 0), pr * 0.75, C.water, show);
+    });
+
+    /* 6. treatment plant: a dashed outline until it runs */
+    var on = treat, sa = 0.35 + 0.65 * on, sd = on < 0.5 ? [4, 4] : [];
+    function box(bd, z0, fa, strokeA, dsh) {
+      var u0 = bd.u, v0 = bd.v, u1 = bd.u + bd.w, v1 = bd.v + bd.d, zb = z0 + (bd.z || 0), zt = zb + bd.h;
+      var A = P(u0, v1, zb), Bq = P(u1, v1, zb), Cq = P(u1, v0, zb), At = P(u0, v1, zt), Bt = P(u1, v1, zt), Ct = P(u1, v0, zt), Dt = P(u0, v0, zt);
+      ctx.setLineDash(dsh || []);
+      poly([A, Bq, Bt, At], al(mix(C.sheet, C.ink, 0.07), fa), al(C.ink, strokeA), 1);
+      poly([Bq, Cq, Ct, Bt], al(mix(C.sheet, C.ink, 0.17), fa), al(C.ink, strokeA), 1);
+      poly([At, Bt, Ct, Dt], al(bd.top || C.sheet, fa), al(C.ink, strokeA), 1);
+      ctx.setLineDash([]);
+    }
+    ctx.setLineDash(sd); poly([P(STP.pad.u, STP.pad.v, 0), P(STP.pad.u + STP.pad.w, STP.pad.v, 0), P(STP.pad.u + STP.pad.w, STP.pad.v + STP.pad.d, 0), P(STP.pad.u, STP.pad.v + STP.pad.d, 0)], al(C.sheet, 0.3 * sa), al(C.ink, 0.6 * sa), 1.2); ctx.setLineDash([]);
+    var parts = [];
+    STP.aer.forEach(function (a) { parts.push({ d: depth(a.u + a.w / 2, a.v + a.d / 2), f: function () { box({ u: a.u, v: a.v, w: a.w, d: a.d, h: a.h, top: mix(C.sheet, on > 0.5 ? C.marker : C.muted, 0.28) }, 0, 0.92 * sa, 0.75 * sa, sd); if (on > 0.5) for (var n = 0; n < 9; n++) { var f = frac(n * 0.618 + 0.1), g = frac(n * 0.381 + t * 0.9 + n * 0.2); dot(P(a.u + 0.12 + f * (a.w - 0.24), a.v + 0.1 + frac(n * 0.27) * (a.d - 0.2), a.h + g * 0.06), pr * 0.55, C.sheet, (1 - g) * 0.8 * on); } } }); });
+    STP.cla.forEach(function (a, n) { parts.push({ d: depth(a.u, a.v), f: function () {
+      var p0 = P(a.u, a.v, 0), p1 = P(a.u, a.v, a.h), rx = a.r * k, ry = a.r * k * sp;
+      ctx.setLineDash(sd); ctx.beginPath(); ctx.ellipse(p0[0], p0[1], rx, ry, 0, 0, Math.PI); ctx.lineTo(p1[0] - rx, p1[1]); ctx.ellipse(p1[0], p1[1], rx, ry, 0, Math.PI, 0, true); ctx.closePath();
+      ctx.fillStyle = al(mix(C.sheet, C.ink, 0.12), 0.92 * sa); ctx.fill(); ctx.strokeStyle = al(C.ink, 0.75 * sa); ctx.lineWidth = 1; ctx.stroke();
+      ell(a.u, a.v, a.h, a.r, al(mix(C.sheet, on > 0.5 ? C.water : C.muted, 0.3 + 0.25 * on), 0.95 * sa), al(C.ink, 0.75 * sa), 1); ctx.setLineDash([]);
+      ell(a.u, a.v, a.h, a.r * 0.16, al(C.sheet, sa), al(C.ink, 0.75 * sa), 1);
+      var an = (on > 0.5 ? t * 0.9 : 0.6) + n * 1.7, e0 = P(a.u - Math.cos(an) * a.r, a.v - Math.sin(an) * a.r, a.h + 0.05), e1 = P(a.u + Math.cos(an) * a.r, a.v + Math.sin(an) * a.r, a.h + 0.05);
+      line(e0, e1, al(C.ink, 0.9 * sa), 1.6);
+    } }); });
+    parts.push({ d: depth(STP.house.u + 0.5, STP.house.v + 0.3), f: function () { box(STP.house, 0, 0.95 * sa, 0.8 * sa, sd); } });
+    parts.push({ d: depth(STP.inlet.u + 0.35, STP.inlet.v + 0.3), f: function () { box(STP.inlet, 0, 0.95 * sa, 0.8 * sa, sd); } });
+    /* process lines inside the plant */
+    var pl = path([[SU + 0.6, SV + 3.4], [SU + 0.6, SV + 2.95], [SU + 0.15, SV + 2.4], [SU + 0.15, SV + 0.66], [SU + 0.3, SV + 0.66]]), pl2 = path([[SU + 1.75, SV + 0.97], [SU + 2.11, SV + 0.95]]), pl3 = path([[SU + 2.75, SV + 1.59], [SU + 2.75, SV + 1.96]]);
+    [pl, pl2, pl3].forEach(function (l) { pline(l, 0.02, 0, l.len, al(C.ink, 0.5 * sa), 1.2, sd); });
+    pline(OUT, 0, 0, OUT.len, al(on > 0.5 ? C.water : C.muted, 0.9 * sa), 2, sd);
+    parts.sort(function (a, b) { return a.d - b.d; }).forEach(function (o) { o.f(); });
+    if (on > 0.02) for (q = 0; q < 6; q++) dot(P.apply(null, at(OUT, frac(t * 0.5 + q / 6) * OUT.len).concat([0])), pr, C.water, on);
+
+    /* 7. riverside trees, then the city itself, far to near */
+    BANK.forEach(function (tr) { ell(tr.u, tr.v, 0, tr.s, al(C.muted, 0.22), al(C.muted, 0.7), 1); });
+    TREES.forEach(function (tr) { ell(tr.u, tr.v, LZ, tr.s, al(C.muted, 0.2), al(C.muted, 0.7 - 0.3 * lift), 1); });
+    var fa = 0.96 - 0.72 * lift;
+    BLD.map(function (bd) { return { b: bd, d: depth(bd.u + bd.w / 2, bd.v + bd.d / 2) + (bd.tower ? 0.01 : 0) }; }).sort(function (a, b) { return a.d - b.d; }).forEach(function (o) { box(o.b, LZ, fa, 0.62 - 0.14 * lift); });
+
+    /* 8. labels: [u, v, z, text, dx, dy, alpha, colour] */
+    (st.labels || []).forEach(function (L) {
+      var a = L[6] == null ? 1 : L[6]; if (a <= 0.01) return;
+      var p = P(L[0], L[1], L[2] || 0), x = p[0] + L[4] * fs, y = p[1] + L[5] * fs, col = L[7] || C.ink;
+      ctx.globalAlpha = a; line(p, [x, y], al(col, 0.75), 1); dot(p, 2.6 * fs, col, a); ctx.globalAlpha = a;
+      ctx.font = "500 " + (12 * fs) + "px 'IBM Plex Mono',ui-monospace,Consolas,monospace"; ctx.textBaseline = "middle";
+      var tw = ctx.measureText(L[3]).width, right = L[4] >= 0, bx = right ? x + 5 * fs : x - 5 * fs - tw - 12 * fs;
+      ctx.fillStyle = al(C.bg, 0.86); ctx.fillRect(bx, y - 11 * fs, tw + 12 * fs, 22 * fs); ctx.strokeStyle = al(col, 0.6); ctx.lineWidth = 1; ctx.strokeRect(bx + 0.5, y - 11 * fs + 0.5, tw + 12 * fs - 1, 22 * fs - 1);
+      ctx.fillStyle = col; ctx.textAlign = "left"; ctx.fillText(L[3], bx + 6 * fs, y + 0.5); ctx.globalAlpha = 1;
+    });
+  }
+  return { draw: draw, fitCam: fitCam, DARK: DARK, LIGHT: LIGHT, dims: { CW: CW, CH: CH, SU: SU, SV: SV, roadU: roadU, roadV: roadV, rivC: rivC, icV: icV, RW: RW, buildings: BLD.length } };
+})();
+</script>
+<script>
+/* Geo: a dot-matrix map of the Indian Ocean rim, drawn from simplified hand-made coastlines.
+   Land is one colour with no political borders. It is a backdrop, not a survey map. */
+window.Geo = (function () {
+  "use strict";
+  /* coastlines as [lon, lat] */
+  var MAIN = [
+    [8, 37.3], [10, 37.3], [11.1, 37], [10.6, 35.8], [10.1, 34.3], [11.1, 33.2], [13.2, 32.9], [15.2, 32.4], [15.7, 31.3], [17.5, 30.9], [19.1, 30.3], [20, 30.9], [20.1, 32.1], [21.6, 32.9], [23.1, 32.6], [25.1, 31.6], [27.2, 31.4], [29, 30.8], [30, 31.2], [31, 31.6], [32.3, 31.3], [33.8, 31.1], [34.5, 31.5], [34.9, 32.8], [35.5, 33.9], [35.9, 35], [35.8, 36.3], [36.2, 36.8], [34.6, 36.8], [32.6, 36.1], [30.7, 36.9], [29.1, 36.6], [27.4, 37], [26.3, 38.3], [26.2, 39.5], [26.2, 44],
+    [103, 44], [103, 12.2], [100.9, 12.7], [100.5, 13.5], [100, 13.2], [99.95, 12.6], [99.8, 11.8], [99.2, 10.5], [99.3, 9.2], [100, 8.4], [100.6, 7.2], [101.3, 6.9], [102.2, 6.2], [103.4, 4.2], [103.4, 2.6], [104.2, 1.4], [103.5, 1.3], [102.2, 2.2], [101.4, 3], [100.3, 5.4], [100, 6.6], [99.3, 7.5], [98.3, 7.9], [98.6, 9.9], [98.6, 12.4], [98.2, 14.1], [97.8, 15.2], [97.6, 16.5], [97, 17], [96.3, 16.6], [95.3, 15.8], [94.2, 16], [94.3, 18.5], [92.9, 20.1], [92, 21.4], [91.8, 22.3], [90.9, 22.5], [89.5, 21.8], [88.3, 21.6], [87.5, 21.6], [87, 21.5], [86.7, 20.3], [85.8, 19.8], [84.9, 19.3], [83.3, 17.7], [82.3, 16.9], [81.2, 16.2], [80.2, 15.5], [80.3, 13.1], [79.8, 11.9], [79.85, 10.8], [79.9, 10.3], [79.3, 9.3], [78.2, 8.8], [77.55, 8.08], [76.9, 8.5], [76.25, 9.95], [75.77, 11.25], [74.8, 12.9], [74.1, 14.8], [73.8, 15.5], [73.3, 17], [72.8, 18.95], [72.8, 20.4], [72.7, 21.1], [72.5, 22.3], [72.2, 21.8], [71, 20.7], [70.4, 20.9], [69.6, 21.6], [68.97, 22.25], [69.05, 22.5], [70.3, 22.9], [69.35, 22.8], [68.4, 23.6], [67.5, 24], [66.95, 24.85], [66.5, 25.4], [64.6, 25.2], [63.45, 25.25], [62.3, 25.1], [60.6, 25.3], [57.8, 25.65], [56.9, 27.1], [56.3, 27.2], [54.9, 26.55], [53.4, 26.6], [52.05, 27.8], [50.8, 28.9], [50.1, 30], [48.9, 30], [47.95, 29.35], [48.5, 28.5], [49.65, 27], [50.1, 26.45], [50.8, 24.7], [50.8, 25.6], [51.2, 26.15], [51.6, 25.3], [51.4, 24.6], [51.8, 24.1], [54.4, 24.45], [55.3, 25.25], [55.95, 25.8], [56.35, 26.35], [56.35, 25.1], [56.75, 24.35], [58.55, 23.6], [59.8, 22.5], [58.7, 20.5], [57.7, 19.65], [56.4, 18], [54.1, 17], [53, 16.6], [49.1, 14.55], [46.7, 13.4], [45, 12.8], [43.45, 12.65], [43.25, 13.3], [42.95, 14.8], [42.55, 16.9], [41.1, 19.1], [39.15, 21.5], [38.05, 24.1], [36.45, 26.25], [35.7, 27.35], [34.9, 28], [35, 29.5], [34.25, 27.75], [32.55, 29.95], [32.35, 29.6], [33.1, 28.35], [33.8, 27.25], [34.3, 26.1], [34.9, 25.05], [35.5, 23.9], [36.65, 22.2], [37.2, 19.6], [37.35, 19.1], [38.55, 18], [39.45, 15.6], [40.3, 14.9], [42.75, 13], [43.15, 11.6], [43.5, 11.35], [45, 10.45], [47.3, 11.3], [49.2, 11.3], [51.3, 11.85], [51.4, 10.45], [49.85, 8], [48.55, 5.35], [45.35, 2.05], [42.55, -0.35], [40.9, -2.3], [40.1, -3.2], [39.65, -4.05], [39.1, -5.1], [39.3, -6.8], [39.5, -8.95], [40.2, -10.3], [40.6, -10.7], [40.5, -13], [40.7, -14.5], [40.7, -15], [36.9, -17.9], [34.9, -19.8], [34.9, -24], [8, -24]
+  ];
+  var ISLANDS = [
+    [[80.2, 9.82], [81.2, 8.55], [81.87, 7.2], [81.4, 6.3], [80.6, 5.92], [80.2, 6.03], [79.85, 6.93], [79.75, 8], [79.9, 9], [79.9, 9.7]],
+    [[49.25, -11.95], [50.1, -13.5], [50.5, -15.5], [49.4, -18], [48.3, -21.5], [47.1, -24.9], [45.2, -25.5], [43.7, -23.4], [43.3, -21.8], [44.4, -19.9], [44, -17.5], [45, -16], [46.3, -15.7], [47.9, -14.6], [48.8, -13.3]],
+    [[95.3, 5.55], [97.5, 5.2], [98.7, 3.8], [100.4, 2.2], [101.5, 1.7], [103.5, -1], [104.8, -2.3], [106, -3.3], [105.8, -5.8], [104.3, -5.6], [102.3, -3.8], [100.35, -0.95], [98.8, 1.75], [97.1, 3.3], [95.4, 5.2]],
+    [[53.3, 12.7], [54.6, 12.7], [54.6, 12.2], [53.3, 12.2]]
+  ];
+  var LAKES = [
+    [[31.75, -0.3], [32.5, 0.1], [33.3, 0.4], [34.1, 0.1], [34.75, -0.15], [34.2, -0.6], [34, -1.1], [33.8, -1.6], [33.6, -2.3], [32.9, -2.55], [32.3, -2.75], [31.75, -2.3], [31.8, -1.3]],
+    [[29.2, -3.3], [29.65, -3.4], [29.8, -4.9], [30.25, -6], [30.85, -7.2], [31.25, -8.5], [30.8, -8.85], [30.35, -8.2], [29.55, -6.8], [29.15, -5.6], [29.1, -4.4]],
+    [[33.85, -9.5], [34.4, -9.7], [34.65, -11], [34.95, -12.2], [35.3, -13.6], [35.1, -14.4], [34.65, -14.2], [34.35, -13], [34.15, -11.8], [33.95, -10.6]],
+    [[48.9, 44], [48.9, 38.4], [49.5, 37.5], [51, 36.7], [52.5, 36.6], [54, 36.9], [53.9, 38], [53.8, 39], [53, 40], [52.7, 44]]
+  ];
+  function inPoly(x, y, p) {
+    var c = false, i, j;
+    for (i = 0, j = p.length - 1; i < p.length; j = i++) if ((p[i][1] > y) !== (p[j][1] > y) && x < (p[j][0] - p[i][0]) * (y - p[i][1]) / (p[j][1] - p[i][1]) + p[i][0]) c = !c;
+    return c;
+  }
+  function isLand(lon, lat) {
+    var i, land = inPoly(lon, lat, MAIN);
+    if (!land) for (i = 0; i < ISLANDS.length; i++) if (inPoly(lon, lat, ISLANDS[i])) { land = true; break; }
+    if (land) for (i = 0; i < LAKES.length; i++) if (inPoly(lon, lat, LAKES[i])) return false;
+    return land;
+  }
+  var STEP = 0.5, LON0 = 12, LON1 = 102, LAT0 = -22, LAT1 = 43.5, DOTS = [];
+  function ss(a, b, x) { x = (x - a) / (b - a); x = x < 0 ? 0 : x > 1 ? 1 : x; return x * x * (3 - 2 * x); }
+  (function () {
+    var lon, lat;
+    for (lat = LAT0; lat <= LAT1; lat += STEP) for (lon = LON0; lon <= LON1; lon += STEP) {
+      if (!isLand(lon, lat)) continue;
+      var coast = !isLand(lon + STEP, lat) || !isLand(lon - STEP, lat) || !isLand(lon, lat + STEP) || !isLand(lon, lat - STEP);
+      /* the drawing fades out towards the edges of the area it covers */
+      var edge = ss(13, 21, lon) * ss(102, 95, lon) * ss(43.5, 35, lat) * ss(-22, -13, lat);
+      if (edge > 0.02) DOTS.push([lon, lat, coast ? 1 : 0, edge]);
+    }
+  })();
+  var PLACES = {
+    roorkee: [77.89, 29.87], gurugram: [77.03, 28.46], kolkata: [88.36, 22.57], madurai: [78.12, 9.93],
+    kigali: [30.06, -1.95], nagpur: [79.09, 21.15], delhi: [77.2, 28.6]
+  };
+  var KX = 0.94;                                           /* east-west squeeze at these latitudes */
+
+  /* cam: {lon, lat, zoom (px per degree), pitch (deg from straight down), rot (deg), cx, cy, dist} */
+  function proj(cam, lon, lat, h) {
+    var x = (lon - cam.lon) * KX, y = lat - cam.lat, z = h || 0, r = (cam.rot || 0) * Math.PI / 180, c = Math.cos(r), s = Math.sin(r);
+    var xr = x * c - y * s, yr = x * s + y * c, p = cam.pitch * Math.PI / 180, cp = Math.cos(p), sp = Math.sin(p);
+    var ys = yr * cp + z * sp, d = -yr * sp + z * cp, D = cam.dist || 90, f = D / (D - d);
+    return [cam.cx + xr * cam.zoom * f, cam.cy - ys * cam.zoom * f, f, d];
+  }
+  function al(c, a) { return "rgba(" + c[0] + "," + c[1] + "," + c[2] + "," + a + ")"; }
+  var COLS = { dot: [70, 118, 130], coast: [110, 190, 206], water: [76, 201, 220], marker: [242, 178, 74], ink: [230, 240, 236], grid: [39, 67, 77] };
+
+  /* o: {reveal 0..1, focus [lon,lat], fade (deg radius of full brightness), dim 0..1, t} */
+  function drawMap(ctx, W, H, cam, o) {
+    o = o || {}; var i, n = DOTS.length, rev = o.reveal == null ? 1 : o.reveal, dim = o.dim == null ? 1 : o.dim, t = o.t || 0;
+    var fx = o.focus ? o.focus[0] : cam.lon, fy = o.focus ? o.focus[1] : cam.lat, fr = o.fade || 30;
+    /* graticule */
+    ctx.lineWidth = 1; var g, q, p;
+    for (g = -20; g <= 40; g += 10) { ctx.beginPath(); for (q = LON0; q <= LON1; q += 3) { p = proj(cam, q, g); q === LON0 ? ctx.moveTo(p[0], p[1]) : ctx.lineTo(p[0], p[1]); } ctx.strokeStyle = al(COLS.grid, (g === 0 ? 0.85 : 0.5) * dim); ctx.stroke(); }
+    for (g = 20; g <= 100; g += 10) { ctx.beginPath(); for (q = LAT0; q <= LAT1; q += 3) { p = proj(cam, g, q); q === LAT0 ? ctx.moveTo(p[0], p[1]) : ctx.lineTo(p[0], p[1]); } ctx.strokeStyle = al(COLS.grid, 0.5 * dim); ctx.stroke(); }
+    if (o.gratLabels !== false) {
+      ctx.font = "500 13px 'IBM Plex Mono',monospace"; ctx.fillStyle = al(COLS.dot, 0.9 * dim); ctx.textAlign = "right"; ctx.textBaseline = "middle";
+      for (g = -10; g <= 30; g += 10) { p = proj(cam, cam.lon + (W - cam.cx - 60) / cam.zoom / KX, g); if (p[1] > 110 && p[1] < H - 160) ctx.fillText((g === 0 ? "EQUATOR" : Math.abs(g) + "\u00B0" + (g > 0 ? "N" : "S")), W - 56, p[1] - 10); } ctx.textAlign = "left";
+    }
+    for (i = 0; i < n; i++) {
+      var d = DOTS[i], dl = (d[0] - fx) * KX, dd = d[1] - fy, dist = Math.sqrt(dl * dl + dd * dd);
+      var a = (1 - Math.max(0, (dist - fr) / (fr * 0.9))) * d[3]; if (a <= 0.02) continue;
+      if (rev < 1) { var rr = rev * 95 - dist; if (rr <= 0) continue; a *= Math.min(1, rr / 6); }
+      p = proj(cam, d[0], d[1]); if (p[0] < -10 || p[0] > W + 10 || p[1] < -10 || p[1] > H + 10) continue;
+      var sz = Math.max(1.1, cam.zoom * STEP * 0.17 * p[2]), wave = 0.5 + 0.5 * Math.sin(dist * 0.55 - t * 1.6);
+      var col = d[2] ? COLS.coast : COLS.dot, aa = (d[2] ? 0.82 : 0.5 + 0.12 * wave) * a * dim;
+      ctx.fillStyle = al(col, aa); ctx.beginPath(); ctx.arc(p[0], p[1], sz, 0, 6.2832); ctx.fill();
+    }
+  }
+  /* an arc from a to b; pr = how much is drawn (0..1) */
+  function arc(ctx, cam, a, b, pr, o) {
+    o = o || {}; if (pr <= 0) return null;
+    var N = 64, i, s, p, d = Math.hypot((b[0] - a[0]) * KX, b[1] - a[1]), hh = o.h == null ? Math.min(11, 1.2 + d * 0.2) : o.h, col = o.col || COLS.marker, al0 = o.alpha == null ? 1 : o.alpha, head = null;
+    function pt(s2) { return proj(cam, a[0] + (b[0] - a[0]) * s2, a[1] + (b[1] - a[1]) * s2, hh * 4 * s2 * (1 - s2)); }
+    function gp(s2) { return proj(cam, a[0] + (b[0] - a[0]) * s2, a[1] + (b[1] - a[1]) * s2, 0); }
+    ctx.lineCap = "round";
+    ctx.beginPath(); for (i = 0; i <= N; i++) { s = i / N * pr; p = gp(s); i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); } ctx.strokeStyle = al(col, 0.22 * al0); ctx.lineWidth = 1.5; ctx.setLineDash([3, 6]); ctx.stroke(); ctx.setLineDash([]);
+    ctx.beginPath(); for (i = 0; i <= N; i++) { s = i / N * pr; p = pt(s); i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); } ctx.strokeStyle = al(col, 0.16 * al0); ctx.lineWidth = 9; ctx.stroke();
+    ctx.strokeStyle = al(col, 0.9 * al0); ctx.lineWidth = 2.4; ctx.stroke();
+    head = pt(pr);
+    if (pr < 1) {
+      var tail = Math.max(0, pr - 0.22); ctx.beginPath(); for (i = 0; i <= 16; i++) { s = tail + (pr - tail) * i / 16; p = pt(s); i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); } ctx.strokeStyle = al(COLS.ink, 0.9 * al0); ctx.lineWidth = 3.2; ctx.stroke();
+      ctx.fillStyle = al(col, 0.25 * al0); ctx.beginPath(); ctx.arc(head[0], head[1], 16, 0, 6.2832); ctx.fill();
+      ctx.fillStyle = al(COLS.ink, al0); ctx.beginPath(); ctx.arc(head[0], head[1], 5, 0, 6.2832); ctx.fill();
+    }
+    ctx.lineCap = "butt"; return head;
+  }
+  /* a ground ring marker with a pulse; a = 0..1 appear */
+  function marker(ctx, cam, ll, a, t, o) {
+    o = o || {}; if (a <= 0) return; var col = o.col || COLS.marker, r0 = (o.r || 0.9), i, p, k;
+    function ring(r, alpha, lw) { ctx.beginPath(); for (i = 0; i <= 40; i++) { k = i / 40 * 6.2832; p = proj(cam, ll[0] + Math.cos(k) * r / KX, ll[1] + Math.sin(k) * r); i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); } ctx.strokeStyle = al(col, alpha); ctx.lineWidth = lw; ctx.stroke(); }
+    var pulse = (t * 0.55) % 1; ring(r0 * (0.6 + pulse * 2.4), (1 - pulse) * 0.6 * a, 1.6); ring(r0 * a, 0.95 * a, 2.2);
+    p = proj(cam, ll[0], ll[1]); ctx.fillStyle = al(col, a); ctx.beginPath(); ctx.arc(p[0], p[1], 4.5 * a, 0, 6.2832); ctx.fill();
+    if (o.stem) { var q = proj(cam, ll[0], ll[1], o.stem * a); ctx.strokeStyle = al(col, 0.85 * a); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); ctx.stroke(); return q; }
+    return p;
+  }
+  return { proj: proj, drawMap: drawMap, arc: arc, marker: marker, PLACES: PLACES, isLand: isLand, COLS: COLS, nDots: DOTS.length };
+})();
+</script>
+<script>
+/* Page behaviour: theme, scroll bar, reveals, the live city model, film chapters, the journey map and the survey demo. */
+(function () {
+  "use strict";
+  var RM = matchMedia("(prefers-reduced-motion: reduce)").matches, root = document.documentElement;
+  var $ = function (id) { return document.getElementById(id); };
+  function isLight() { return root.dataset.theme === "light"; }
+  function clamp(x, a, b) { return x < a ? a : x > b ? b : x; }
+  function ease(x) { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); }
+  function lerp(a, b, f) { return a + (b - a) * f; }
+  function rgba(c, a) { return "rgba(" + c[0] + "," + c[1] + "," + c[2] + "," + a + ")"; }
+  /* size a canvas to its box, in CSS pixels */
+  function fit(cv) {
+    var w = Math.max(10, cv.clientWidth), h = Math.max(10, cv.clientHeight), d = Math.min(window.devicePixelRatio || 1, 2);
+    if (cv.width !== Math.round(w * d) || cv.height !== Math.round(h * d)) { cv.width = Math.round(w * d); cv.height = Math.round(h * d); }
+    var c = cv.getContext("2d"); c.setTransform(d, 0, 0, d, 0, 0); return { c: c, w: w, h: h, d: d };
+  }
+  var vis = {};
+  function watch(el, key) {
+    vis[key] = true; if (!("IntersectionObserver" in window)) return;
+    new IntersectionObserver(function (e) { vis[key] = e[0].isIntersecting; }, { rootMargin: "60px" }).observe(el);
+  }
+
+  /* ---------- theme ---------- */
+  var GEO = {
+    dark: { dot: [70, 118, 130], coast: [110, 190, 206], water: [76, 201, 220], marker: [242, 178, 74], ink: [230, 240, 236], grid: [39, 67, 77], paper: [7, 19, 25] },
+    light: { dot: [132, 160, 162], coast: [40, 120, 138], water: [11, 107, 128], marker: [181, 106, 0], ink: [19, 39, 44], grid: [208, 217, 213], paper: [237, 241, 238] }
+  };
+  var redraw = [];
+  function applyTheme() {
+    var L = isLight(), src = L ? GEO.light : GEO.dark, k;
+    for (k in src) Geo.COLS[k] = src[k];
+    $("theme").textContent = L ? "Dark" : "Light";
+    var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", L ? "#EDF1EE" : "#071319");
+    redraw.forEach(function (f) { f(); });
+  }
+  $("theme").addEventListener("click", function () {
+    if (isLight()) delete root.dataset.theme; else root.dataset.theme = "light";
+    try { if (isLight()) localStorage.setItem("ap-theme", "light"); else localStorage.removeItem("ap-theme"); } catch (e) {}
+    applyTheme();
+  });
+
+  /* ---------- scroll bar, section in view, reveals, counting numbers ---------- */
+  var bar = $("bar");
+  function onScroll() { var h = document.documentElement.scrollHeight - innerHeight; bar.style.width = (h > 0 ? Math.min(100, scrollY / h * 100) : 0) + "%"; }
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+  function fmt(v, d) { return v.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d }); }
+  function countUp(box) {
+    if (RM) return;
+    box.querySelectorAll("[data-n]").forEach(function (el) {
+      var n = +el.getAttribute("data-n"), d = +(el.getAttribute("data-d") || 0), t0 = 0;
+      requestAnimationFrame(function step(now) {
+        if (!t0) t0 = now; var f = clamp((now - t0) / 1400, 0, 1), e = 1 - Math.pow(1 - f, 3);
+        el.textContent = fmt(f < 1 ? n * e : n, d); if (f < 1) requestAnimationFrame(step);
+      });
+    });
+  }
+  var rvEls = document.querySelectorAll("[data-rv]"), nav = document.querySelector(".top nav");
+  if ("IntersectionObserver" in window) {
+    var links = {}; nav.querySelectorAll("a").forEach(function (a) { links[a.getAttribute("href").slice(1)] = a; });
+    var so = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        for (var k in links) links[k].classList.toggle("on", k === e.target.id);
+        var a = links[e.target.id]; if (a && nav.scrollWidth > nav.clientWidth) nav.scrollTo({ left: a.offsetLeft - nav.offsetLeft - nav.clientWidth / 2 + a.clientWidth / 2, behavior: RM ? "auto" : "smooth" });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    document.querySelectorAll("section[id]").forEach(function (s) { so.observe(s); });
+    var ro = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("go"); countUp(e.target); ro.unobserve(e.target); } }); }, { threshold: 0.12 });
+    rvEls.forEach(function (el) { ro.observe(el); });
+  } else rvEls.forEach(function (el) { el.classList.add("go"); });
+
+  /* months on the current assignment keep counting */
+  (function () {
+    var n = new Date(), m = (n.getFullYear() - 2024) * 12 + (n.getMonth() - 10) + 1; if (m < 25 || m > 400) return;
+    var vals = [m, 13, 9, 36, 24], mx = Math.max.apply(null, vals); $("nagm").textContent = m;
+    document.querySelectorAll("#tbars .b i").forEach(function (i, k) { i.style.setProperty("--w", (vals[k] / mx * 100).toFixed(1) + "%"); });
+  })();
+
+  /* ---------- hero: the live city model ---------- */
+  var D = Twin.dims, twCv = $("twin"), stepBtns = $("twin-steps").children, capEl = $("twin-cap");
+  var tw = { phase: 0, built: 0, divert: 0, treat: 0, lift: 0, conn: 0, yaw: 30, t: 0, auto: !RM, dwell: 0, user: false, drag: null };
+  var CAPS = [
+    "Today: city drains carry sewage straight into the river.",
+    "Intercept: a sewer laid along the bank picks up every drain before it reaches the water.",
+    "Treat: the flow goes to a treatment plant, and clean water goes back to the river.",
+    "Connect: lift the streets and you see the last step, every home joined to the sewer network."
+  ];
+  var GOAL = [[0, 0, 0, 0, 0], [1, 1, 0, 0, 0], [1, 1, 1, 0, 0], [1, 1, 1, 1, 1]];   /* interceptor built, drains diverted, plant running, streets lifted, homes connected */
+  var DWELL = [5.5, 8, 6.5, 9.5];
+  function setPhase(k, byUser) {
+    tw.phase = k; tw.dwell = 0; if (byUser) tw.auto = false;
+    for (var i = 0; i < 4; i++) { stepBtns[i].classList.toggle("on", i === k); stepBtns[i].setAttribute("aria-pressed", i === k ? "true" : "false"); }
+    capEl.textContent = CAPS[k];
+    if (RM) { var g = GOAL[k]; tw.built = g[0]; tw.divert = g[1]; tw.treat = g[2]; tw.lift = g[3]; tw.conn = g[4]; drawTwin(); }
+  }
+  function toward(v, goal, up, down, dt) { return goal > v ? Math.min(goal, v + dt / up) : Math.max(goal, v - dt / down); }
+  function stepTwin(dt) {
+    var g = GOAL[tw.phase]; tw.t += dt;
+    tw.built = toward(tw.built, g[0], 2.2, 0.7, dt);
+    tw.divert = toward(tw.divert, tw.built > 0.999 ? g[1] : 0, 2.4, 0.7, dt);
+    tw.treat = toward(tw.treat, g[2], 1.2, 0.6, dt);
+    tw.lift = toward(tw.lift, g[3], 1.7, 0.9, dt);
+    tw.conn = toward(tw.conn, tw.lift > 0.5 ? g[4] : 0, 2.6, 0.5, dt);
+    if (tw.auto) { tw.dwell += dt; if (tw.dwell > DWELL[tw.phase]) setPhase((tw.phase + 1) % 4, false); }
+    if (!tw.user) tw.yaw = 30 + 5 * Math.sin(tw.t * 0.22);
+  }
+  function twinCam(vw, vh, yaw, pitch, lf, zoom) {
+    var c0 = Twin.fitCam(vw, vh, { yaw: yaw, pitch: pitch, lift: 0, pad: 0.02 }), c1 = Twin.fitCam(vw, vh, { yaw: yaw, pitch: pitch, lift: 1, pad: 0.02 });
+    var cx = vw / 2, cy = vh / 2;
+    return { yaw: yaw, pitch: pitch, cu: c0.cu, cv: c0.cv, scale: lerp(c0.scale, c1.scale, lf) * zoom, ox: cx + (lerp(c0.ox, c1.ox, lf) - cx) * zoom, oy: cy + (lerp(c0.oy, c1.oy, lf) - cy) * zoom };
+  }
+  function drawTwin() {
+    var f = fit(twCv), c = f.c, w = f.w, h = f.h, C = isLight() ? Twin.LIGHT : Twin.DARK, lf = ease(tw.lift);
+    c.clearRect(0, 0, w, h);
+    var cam = twinCam(w, h, tw.yaw, 33, lf, 1.12), fs = clamp(w / 640, 0.85, 1.12), ru = D.roadU(2), labels = [];
+    cam.oy -= h * 0.035 * (1 - lf);
+    if (w >= 470) labels = [
+      [ru, D.rivC(ru) - D.RW / 2 + 0.1, 0, "DRAINS REACH THE RIVER", 54, 58, (1 - ease(tw.built * 4)) * (1 - lf), C.sludge],
+      [6.2, D.icV(6.2), 0, "INTERCEPTOR SEWER", -64, 84, ease((tw.built - 0.45) * 3) * (1 - lf)],
+      [D.SU + 1.0, D.SV + 0.35, 0.3, "TREATMENT PLANT", 14, -54, ease(tw.treat) * (1 - lf), C.water],
+      [D.roadU(1), D.roadV(2), 0, "HOUSE CONNECTIONS", -40, 86, ease(tw.conn * 1.6) * lf, C.water]
+    ];
+    Twin.draw(c, w, h, { t: tw.t + 3, lift: tw.lift, built: ease(tw.built), divert: ease(tw.divert), treat: ease(tw.treat), conn: tw.conn, cam: cam, C: C, labels: labels, font: fs, glow: 1 });
+  }
+  for (var si = 0; si < 4; si++) (function (k) { stepBtns[k].addEventListener("click", function () { setPhase(k, true); }); })(si);
+  twCv.addEventListener("pointerdown", function (e) { tw.drag = { x: e.clientX, yaw: tw.yaw }; tw.user = true; if (twCv.setPointerCapture) try { twCv.setPointerCapture(e.pointerId); } catch (er) {} });
+  twCv.addEventListener("pointermove", function (e) { if (!tw.drag) return; tw.yaw = clamp(tw.drag.yaw - (e.clientX - tw.drag.x) * 0.2, 8, 62); if (RM) drawTwin(); });
+  ["pointerup", "pointercancel", "pointerleave"].forEach(function (n) { twCv.addEventListener(n, function () { tw.drag = null; }); });
+  watch(twCv, "twin");
+
+  /* ---------- film: chapter buttons ---------- */
+  (function () {
+    var vid = $("vid"), list = $("chapters"), CH = window.FILM_CH || [], btns = [];
+    function mmss(s) { s = Math.floor(s); return Math.floor(s / 60) + ":" + ("0" + s % 60).slice(-2); }
+    CH.forEach(function (ch) {
+      var li = document.createElement("li"), b = document.createElement("button"), s = document.createElement("span");
+      b.type = "button"; s.textContent = mmss(ch[0]); b.appendChild(s); b.appendChild(document.createTextNode(ch[1]));
+      b.addEventListener("click", function () { vid.currentTime = ch[0] + 0.05; var p = vid.play(); if (p && p.catch) p.catch(function () {}); });
+      li.appendChild(b); list.appendChild(li); btns.push(b);
+    });
+    vid.addEventListener("timeupdate", function () { var t = vid.currentTime, k = -1; CH.forEach(function (ch, i) { if (t >= ch[0] - 0.01) k = i; }); if (vid.paused && t < 0.05) k = -1; btns.forEach(function (b, i) { b.classList.toggle("on", i === k); }); });
+    if (window.FILM_DUR) { var d = Math.round(window.FILM_DUR); $("film-len").textContent = Math.floor(d / 60) + " min " + (d % 60) + " s"; }
+  })();
+
+  /* ---------- journey: a map that flies from stop to stop ---------- */
+  var PL = Geo.PLACES, rtCv = $("route"), navBtns = $("jr-nav").children, DUR = 7.5;
+  var STOPS = [
+    { ll: PL.roorkee, n: "Roorkee · IIT", al: "left", stem: 46 }, { ll: PL.gurugram, n: "Gurugram", al: "right", stem: 22 },
+    { ll: PL.kolkata, n: "Kolkata", al: "left", stem: 30 }, { ll: PL.madurai, n: "Madurai", al: "left", stem: 26 },
+    { ll: PL.kigali, n: "Kigali · Rwanda", al: "left", stem: 34 }, { ll: PL.nagpur, n: "Nagpur", al: "right", stem: 30 }
+  ];
+  var SC = [
+    { when: "Jul 2017 to Jul 2019 · Gurugram, India", title: "Ridobiko", role: "Digital Marketing Head", big: "2 yrs", lab: "inside a startup, learning data and the web", cam: [79, 25.5, 34],
+      li: ["Led SEO, social media, campaigns and web analytics for a bike-rental startup.", "Picked up the habit that stayed: if a tool is missing, build it."] },
+    { when: "Dec 2019 to Nov 2022 · Kolkata, India", title: "Smart Water Management", role: "Water Supply Engineer, for PHED West Bengal · ADB funded", big: "3 yrs", lab: "on a live-data water system", cam: [82.5, 23.5, 36],
+      li: ["Live data from treatment plants, tanks and networks into one O&M control room.", "Site surveys for sensor locations, then requirements through to implementation.", "Maintenance, customer and complaint apps, plus flood early-warning work."] },
+    { when: "Dec 2022 to Aug 2023 · Madurai and Kolkata, India", title: "Sewerage and water supply design", role: "Design Engineer", big: "2", lab: "detailed project reports", cam: [82, 17.5, 44],
+      li: ["Madurai sewerage DPR for TNUIFSL: surveys, projections and design reports.", "Water supply DPR and tender documents for DRDO, Kolkata."] },
+    { when: "Aug 2023 to Sep 2024 · Kigali, Rwanda", title: "Busogwe Water Supply & Bishya Dam", role: "Design support, then Project Manager from March 2024 · AfDB funded", big: "13 mo", lab: "on deputation in Rwanda", cam: [55, 7.5, 76],
+      li: ["Studies and designs for a water supply system and a raw-water dam, for WASAC.", "Main client contact, with a team split across India and Rwanda.", "Presented at the IWA Water and Development Congress, Kigali, December 2023."] },
+    { when: "Nov 2024 to present · Nagpur, India", title: "Pollution Abatement of River Nag", role: "Project Manager (TCE, lead partner) · JICA funded", big: "\u20B91,927 Cr", lab: "sewerage programme, 5 packages", cam: [60, 11, 72],
+      li: ["Tendering support under JICA procedures, contract, staffing and billing.", "Monthly and quarterly reporting to NMC, NRCD and JICA without a missed month.", "Executive MBA at IIM Nagpur alongside, class of 2027."] }
+  ];
+  var rt = { k: 0, el: 0, playing: !RM, from: null, camT: 1, cache: document.createElement("canvas"), key: "", now: 0 };
+  function camAt(w, h) {
+    var to = SC[rt.k].cam, e = ease(rt.camT), fr = rt.from || to;
+    var lon = lerp(fr[0], to[0], e), lat = lerp(fr[1], to[1], e), span = Math.exp(lerp(Math.log(fr[2]), Math.log(to[2]), e));
+    if (w < 520) span *= 1.12;
+    return { lon: lon, lat: lat, zoom: w / span, pitch: 46, rot: 0, cx: w / 2, cy: h * 0.5, dist: 90, span: span };
+  }
+  function showStage(k, user) {
+    var w = rtCv.clientWidth, h = rtCv.clientHeight, cur = camAt(w, h);
+    rt.from = [cur.lon, cur.lat, cur.span / (w < 520 ? 1.12 : 1)]; rt.camT = RM ? 1 : 0; rt.k = k; rt.el = 0; if (user) rt.playing = false;
+    var s = SC[k]; $("jr-when").textContent = s.when; $("jr-title").textContent = s.title; $("jr-role").textContent = s.role; $("jr-big").textContent = s.big; $("jr-lab").textContent = s.lab;
+    var ul = $("jr-list"); ul.textContent = ""; s.li.forEach(function (t) { var li = document.createElement("li"); li.textContent = t; ul.appendChild(li); });
+    for (var i = 0; i < navBtns.length; i++) { navBtns[i].classList.toggle("on", i === k); navBtns[i].setAttribute("aria-pressed", i === k ? "true" : "false"); navBtns[i].style.removeProperty("--p"); }
+    if (!RM) { var card = ul.parentNode; card.classList.remove("in"); void card.offsetWidth; card.classList.add("in"); }
+    if (RM) drawRoute();
+  }
+  function stepRoute(dt) {
+    rt.now += dt; rt.el += dt; rt.camT = Math.min(1, rt.camT + dt / 1.8);
+    if (rt.playing) { navBtns[rt.k].style.setProperty("--p", (Math.min(1, rt.el / DUR) * 100).toFixed(1) + "%"); if (rt.el >= DUR) showStage((rt.k + 1) % SC.length, false); }
+  }
+  function drawRoute() {
+    var f = fit(rtCv), c = f.c, w = f.w, h = f.h, cam = camAt(w, h), CO = Geo.COLS, p = RM ? 1 : ease((rt.el - 0.15) / 1.9), i;
+    var key = [f.d, w, h, cam.lon.toFixed(3), cam.lat.toFixed(3), cam.span.toFixed(3), isLight()].join("|");
+    if (key !== rt.key) {
+      rt.key = key; rt.cache.width = Math.round(w * f.d); rt.cache.height = Math.round(h * f.d);
+      var cc = rt.cache.getContext("2d"); cc.setTransform(f.d, 0, 0, f.d, 0, 0); cc.clearRect(0, 0, w, h);
+      Geo.drawMap(cc, w, h, cam, { reveal: 1, fade: Math.max(16, cam.span * 0.6), dim: 1, t: 0, gratLabels: false });
+    }
+    c.clearRect(0, 0, w, h); c.drawImage(rt.cache, 0, 0, w, h);
+    for (i = 0; i <= rt.k; i++) Geo.arc(c, cam, STOPS[i].ll, STOPS[i + 1].ll, i === rt.k ? p : 1, i === rt.k ? {} : { col: CO.water, alpha: 0.5 });
+    STOPS.forEach(function (s, j) {
+      var here = j === rt.k + 1 && p >= 1, seen = j <= rt.k || here, q;
+      if (!seen) { q = Geo.proj(cam, s.ll[0], s.ll[1]); c.fillStyle = rgba(CO.dot, 0.9); c.beginPath(); c.arc(q[0], q[1], 2.5, 0, 6.2832); c.fill(); return; }
+      q = Geo.marker(c, cam, s.ll, 1, here ? rt.now : 1.8163, { stem: s.stem / cam.zoom, r: (here ? 12 : 8) / cam.zoom, col: here ? CO.marker : CO.water });
+      if (!q) return;
+      c.font = "600 " + (here ? 17 : 14) + "px 'Barlow Condensed','Arial Narrow',sans-serif"; c.textBaseline = "middle"; c.textAlign = s.al;
+      var txt = s.n.toUpperCase(), tw2 = c.measureText(txt).width, x = q[0] + (s.al === "left" ? 7 : -7), y = q[1] - 2;
+      c.fillStyle = rgba(CO.paper, 0.78); c.fillRect(s.al === "left" ? x - 4 : x - tw2 - 4, y - 10, tw2 + 8, 20);
+      c.fillStyle = here ? rgba(CO.marker, 1) : rgba(CO.ink, 0.92); c.fillText(txt, x, y + 1);
+    });
+    c.textAlign = "right"; c.textBaseline = "alphabetic"; c.font = "500 10px 'IBM Plex Mono',ui-monospace,monospace"; c.fillStyle = rgba(CO.dot, 1); c.fillText("WHERE THE WORK HAS BEEN", w - 14, 20); c.textAlign = "left";
+  }
+  for (var ni = 0; ni < navBtns.length; ni++) (function (k) { navBtns[k].addEventListener("click", function () { showStage(k, true); }); })(ni);
+  watch(rtCv, "route");
+
+  /* ---------- digital: the survey app's live map (sample points) ---------- */
+  var svCv = $("survey"), SURV = (function () {
+    var o = [], s = 11, i; function r() { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }
+    for (i = 0; i < 44; i++) { var vert = r() < 0.5, lane = Math.floor(r() * (vert ? 5 : 3)), along = 0.06 + r() * 0.88, side = (r() < 0.5 ? -1 : 1) * (0.035 + r() * 0.03); o.push(vert ? [(lane + 0.5) / 5 + side, along] : [along, (lane + 0.55) / 3 + side * 1.4]); }
+    return o;
+  })();
+  function drawSurvey(t) {
+    var f = fit(svCv), c = f.c, w = f.w, h = f.h, CO = Geo.COLS, i, tt = RM ? 12 : t % 17, n = 8 + (SURV.length - 8) * ease((tt - 1) / 10.5), last = Math.floor(n);
+    c.clearRect(0, 0, w, h); c.strokeStyle = rgba(CO.grid, 1); c.lineWidth = 4;
+    for (i = 0; i < 5; i++) { var x = w * (i + 0.5) / 5; c.beginPath(); c.moveTo(x - 4, 0); c.lineTo(x + 4, h); c.stroke(); }
+    for (i = 0; i < 3; i++) { var y = h * (i + 0.55) / 3; c.beginPath(); c.moveTo(0, y - 4); c.lineTo(w, y + 4); c.stroke(); }
+    for (i = 0; i < Math.min(SURV.length, Math.ceil(n)); i++) {
+      var px = clamp(SURV[i][0], 0.04, 0.96) * w, py = clamp(SURV[i][1], 0.16, 0.94) * h, pop = clamp(n - i, 0, 1), fresh = i >= last - 1;
+      if (fresh && !RM) { var q = (t * 1.3) % 1; c.strokeStyle = rgba(CO.marker, 1 - q); c.lineWidth = 1.2; c.beginPath(); c.arc(px, py, 3 + q * 9, 0, 6.2832); c.stroke(); }
+      c.fillStyle = fresh ? rgba(CO.marker, 1) : rgba(CO.water, 1); c.beginPath(); c.arc(px, py, 3.1 * pop, 0, 6.2832); c.fill();
+    }
+    c.fillStyle = rgba(CO.ink, 0.95); c.font = "500 9px 'IBM Plex Mono',ui-monospace,monospace"; c.textAlign = "right"; c.textBaseline = "alphabetic"; c.fillText(last + " SURVEYED", w - 6, 12); c.textAlign = "left";
+  }
+  watch(svCv, "survey");
+
+  /* ---------- start ---------- */
+  redraw.push(function () { rt.key = ""; if (RM) { drawTwin(); drawRoute(); drawSurvey(0); } });
+  applyTheme();
+  if (RM) {
+    setPhase(2, false); drawRoute(); drawSurvey(0);
+    var rz; addEventListener("resize", function () { clearTimeout(rz); rz = setTimeout(function () { drawTwin(); drawRoute(); drawSurvey(0); }, 150); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { drawTwin(); drawRoute(); drawSurvey(0); });
+  } else {
+    var last = 0;
+    requestAnimationFrame(function loop(now) {
+      var dt = last ? Math.min(0.05, (now - last) / 1000) : 0; last = now;
+      if (vis.twin) { stepTwin(dt); drawTwin(); }
+      if (vis.route) { stepRoute(dt); drawRoute(); }
+      if (vis.survey) drawSurvey(now / 1000);
+      requestAnimationFrame(loop);
+    });
+  }
 })();
 </script>
 <script>
