@@ -1,0 +1,48 @@
+{
+ "updated": "2026-12-29",
+ "partial": true,
+ "months": [
+  {
+   "m": "2026-07",
+   "ride": 108.5,
+   "rides": 9,
+   "walk": null,
+   "walks": null
+  },
+  {
+   "m": "2026-08",
+   "ride": 144.6,
+   "rides": 13,
+   "walk": null,
+   "walks": null
+  },
+  {
+   "m": "2026-09",
+   "ride": 82.9,
+   "rides": 9,
+   "walk": null,
+   "walks": null
+  },
+  {
+   "m": "2026-10",
+   "ride": 59.5,
+   "rides": 2,
+   "walk": null,
+   "walks": null
+  },
+  {
+   "m": "2026-11",
+   "ride": 361.8,
+   "rides": 22,
+   "walk": 111.4,
+   "walks": 31
+  },
+  {
+   "m": "2026-12",
+   "ride": 455.6,
+   "rides": 17,
+   "walk": 169.8,
+   "walks": 49
+  }
+ ]
+}

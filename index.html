@@ -60,6 +60,7 @@ section{padding:60px 0;border-top:1px solid var(--line);scroll-margin-top:56px}
       <a href="#range">Range</a>
       <a href="#tools">Tools</a>
       <a href="#background">Background</a>
+      <a href="#fitness" id="fit-link" hidden>Fitness</a>
       <a href="#contact">Contact</a>
       <button type="button" id="theme" aria-label="Switch between light and dark">Light / Dark</button>
     </nav>
@@ -706,6 +707,53 @@ figcaption{margin-top:6px;font-size:13px;color:var(--muted)}
 </section>
 
 <style>
+#fitness{--ride:#007A99;--walk:#B56A00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #fitness{--ride:#1FA3C4;--walk:#C98718}}
+:root[data-theme="dark"] #fitness{--ride:#1FA3C4;--walk:#C98718}
+.fit-grid{display:grid;grid-template-columns:240px 1fr;border:1px solid var(--ink);background:var(--sheet)}
+.fit-grid>*{min-width:0}
+.fit-now{display:grid;grid-template-rows:1fr 1fr;border-right:1px solid var(--line)}
+.fit-now>div{padding:20px 22px;display:flex;flex-direction:column;justify-content:center}
+.fit-now>div+div{border-top:1px solid var(--line)}
+.fit-now b{font:700 52px/1 var(--display);font-variant-numeric:tabular-nums;margin-top:8px}
+.fit-now b small{font-size:22px;margin-left:5px;color:var(--muted)}
+.fit-now span{font-size:14px;color:var(--muted);margin-top:4px}
+.fit-now .tag i,.fit-tip i{display:inline-block;width:12px;height:3px;margin-right:7px;vertical-align:middle}
+.fit-plot{position:relative;padding:18px 16px 10px}
+.fit-plot svg{overflow:visible;outline-offset:3px;touch-action:pan-y}
+.fit-plot .gl{stroke:var(--line);stroke-width:1}
+.fit-plot .ax{font:11px var(--mono);fill:var(--muted)}
+.fit-plot .nm{font:600 17px var(--display);fill:var(--ink);letter-spacing:.02em;text-transform:uppercase}
+.fit-plot .nd{font:11px var(--mono);fill:var(--muted)}
+.fit-plot .cv{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.fit-plot .pt{stroke:var(--sheet);stroke-width:2}
+.fit-plot .xh{stroke:var(--muted);stroke-width:1}
+.fit-tip{position:absolute;top:10px;pointer-events:none;background:var(--ink);color:var(--paper);padding:9px 12px;font-size:13px;line-height:1.55;white-space:nowrap}
+.fit-tip b{display:block;font:600 16px/1.3 var(--display);text-transform:uppercase;letter-spacing:.03em}
+.fit-tab{margin-top:12px;font-size:14px;color:var(--muted)}
+.fit-tab summary{cursor:pointer}
+.fit-tab table{border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}
+.fit-tab th,.fit-tab td{padding:5px 22px 5px 0;text-align:right;border-bottom:1px solid var(--line);font-weight:400}
+.fit-tab th:first-child{text-align:left}
+.fit-tab thead th{font:500 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+@media (max-width:760px){.fit-grid{grid-template-columns:1fr}.fit-now{grid-template-rows:none;grid-template-columns:1fr 1fr;border-right:0;border-bottom:1px solid var(--line)}.fit-now>div{padding:16px}.fit-now>div+div{border-top:0;border-left:1px solid var(--line)}.fit-now b{font-size:42px}.fit-plot{padding:14px 10px 8px}}
+</style>
+<section id="fitness" hidden>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Off the clock: on the bike, on foot</h2>
+      <p class="tag" id="fit-upd"></p>
+    </div>
+    <div class="fit-grid">
+      <div class="fit-now" id="fit-now"></div>
+      <div class="fit-plot" id="fit-plot"></div>
+    </div>
+    <p class="note" id="fit-note"></p>
+    <details class="fit-tab"><summary>Show the numbers</summary><table id="fit-table"></table></details>
+  </div>
+</section>
+
+<style>
 .contact h2{font-size:clamp(38px,6.4vw,76px);max-width:15ch;margin-top:12px}
 .contact p.say{max-width:56ch;color:var(--muted);font-size:17px;margin-top:16px}
 .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--ink);margin-top:24px;max-width:720px}
@@ -876,6 +924,79 @@ function loop(now){var dt=Math.min(0.05,(now-last)/1000);last=now;
 if(!RM)requestAnimationFrame(loop);
 var rz;addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(function(){sctx=fit(sys,SW,SH);rctx=fit(route,RW,RH);redraw();},150);});
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){if(RM)drawRoute(1);});
+})();
+</script>
+<script>
+/* Monthly cycling and walking, read from strava-monthly.json, which is refreshed every day. Section stays hidden if the file cannot be read. */
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id);},NS="http://www.w3.org/2000/svg";
+var MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],MF=["January","February","March","April","May","June","July","August","September","October","November","December"];
+var S=[{k:"ride",n:"Cycling",c:"var(--ride)",u:"ride"},{k:"walk",n:"Walking",c:"var(--walk)",u:"walk"}];
+function sv(p,t,a,txt){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;p.appendChild(e);return e;}
+function el(p,t,txt,cls){var e=document.createElement(t);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;p.appendChild(e);return e;}
+function swatch(p,c){var i=document.createElement("i");i.style.background=c;p.appendChild(i);}
+function mon(m){return +m.slice(5)-1;}
+function full(m){return MF[mon(m)]+" "+m.slice(0,4);}
+/* monotone curve: smooth, but never rises above or dips below the real points */
+function curve(p){
+  var n=p.length,i,d=[],t=[];if(n<2)return"";
+  for(i=0;i<n-1;i++)d.push((p[i+1][1]-p[i][1])/(p[i+1][0]-p[i][0]));
+  t[0]=d[0];t[n-1]=d[n-2];
+  for(i=1;i<n-1;i++)t[i]=d[i-1]*d[i]<=0?0:2*d[i-1]*d[i]/(d[i-1]+d[i]);
+  var s="M"+p[0][0]+" "+p[0][1];
+  for(i=0;i<n-1;i++){var h=(p[i+1][0]-p[i][0])/3;s+="C"+(p[i][0]+h)+" "+(p[i][1]+t[i]*h)+" "+(p[i+1][0]-h)+" "+(p[i+1][1]-t[i+1]*h)+" "+p[i+1][0]+" "+p[i+1][1];}
+  return s;
+}
+function start(D){
+  var M=D.months,L=M.length-1,box=$("fit-plot"),u=D.updated.split("-");
+  if(L<1)return;
+  $("fit-upd").textContent="Live from Strava and Google Fit · updated "+(+u[2])+" "+MN[+u[1]-1]+" "+u[0];
+  S.forEach(function(s){var d=el($("fit-now"),"div"),p=el(d,"p",null,"tag"),v=M[L][s.k]||0,c=M[L][s.u+"s"]||0;swatch(p,s.c);p.appendChild(document.createTextNode(s.n));
+    var b=el(d,"b",String(Math.round(v)));el(b,"small","km");el(d,"span",MF[mon(M[L].m)]+(D.partial?" so far · ":" · ")+c+" "+s.u+(c===1?"":"s"));});
+  var first=-1;M.forEach(function(m,i){if(m.walk!=null&&first<0)first=i;});
+  $("fit-note").textContent="Kilometres per month."+(D.partial?" "+MF[mon(M[L].m)]+" is still counting.":"")+(first>0?" Walking is shown from "+full(M[first].m)+", when regular phone tracking starts.":"");
+  var tb=$("fit-table"),r=el(el(tb,"thead"),"tr");["Month","Cycling km","Walking km"].forEach(function(x){el(r,"th",x).scope="col";});
+  var bd=el(tb,"tbody");M.forEach(function(m){var r=el(bd,"tr");el(r,"th",full(m.m)).scope="row";S.forEach(function(s){el(r,"td",m[s.k]==null?"no data":m[s.k].toFixed(1));});});
+  var mx=0;M.forEach(function(m){mx=Math.max(mx,m.ride||0,m.walk||0);});
+  var st=[10,20,25,50,100,200,250,500,1000].filter(function(x){return mx/x<=5;})[0]||2000,top=Math.max(st,Math.ceil(mx/st)*st);
+  var tip=el(box,"div",null,"fit-tip");tip.hidden=true;var svg=null,cur=-1;
+  function draw(){
+    if(svg)svg.remove();
+    var W=Math.max(260,box.clientWidth-(innerWidth<=760?20:32)),H=W<520?250:300,l=38,rt=W<520?24:34,t=26,b=30,pw=W-l-rt,ph=H-t-b;
+    var X=function(i){return l+14+(pw-14)*i/L;},Y=function(v){return t+ph*(1-v/top);};
+    svg=document.createElementNS(NS,"svg");svg.setAttribute("viewBox","0 0 "+W+" "+H);svg.setAttribute("role","img");svg.setAttribute("tabindex","0");
+    svg.setAttribute("aria-label","Line chart of kilometres per month. "+M.map(function(m){return full(m.m)+": cycling "+Math.round(m.ride)+", walking "+(m.walk==null?"no data":Math.round(m.walk));}).join(". ")+".");
+    box.insertBefore(svg,tip);
+    for(var g=0;g<=top;g+=st){sv(svg,"line",{"class":"gl",x1:l,x2:W-rt+10,y1:Y(g),y2:Y(g)});sv(svg,"text",{"class":"ax",x:l-8,y:Y(g)+4,"text-anchor":"end"},g);}
+    sv(svg,"text",{"class":"ax",x:l-8,y:12,"text-anchor":"end"},"km");M.forEach(function(m,i){sv(svg,"text",{"class":"ax",x:X(i),y:H-8,"text-anchor":"middle"},MN[mon(m.m)]);});
+    var xh=sv(svg,"line",{"class":"xh",y1:t,y2:t+ph,visibility:"hidden"}),dots=[],last=null;
+    S.forEach(function(s){
+      var runs=[[]];M.forEach(function(m,i){if(m[s.k]==null){if(runs[runs.length-1].length)runs.push([]);}else runs[runs.length-1].push([X(i),Y(m[s.k])]);});
+      runs.forEach(function(p){if(p.length<2)return;var end=p[p.length-1],open=D.partial&&end[0]===X(L);
+        if(open)sv(svg,"path",{"class":"cv",d:"M"+p[p.length-2].join(" ")+"L"+end.join(" "),"stroke-dasharray":"2 6",style:"stroke:"+s.c});
+        sv(svg,"path",{"class":"cv",d:curve(open?p.slice(0,-1):p),style:"stroke:"+s.c});});
+      M.forEach(function(m,i){if(m[s.k]!=null)dots.push([i,sv(svg,"circle",{"class":"pt",cx:X(i),cy:Y(m[s.k]),r:4.5,style:"fill:"+s.c})]);});
+      /* name each line at its last point, on the side the line does not come from */
+      var v=M[L][s.k],w=M[L-1][s.k];if(v==null)return;
+      var y=Y(v)+(w!=null&&w>v?24:-13);
+      if(y<t+ph-4&&(last===null||Math.abs(y-last)>18)&&Math.abs(Y(M[L].ride||0)-Y(M[L].walk||0))>50){sv(svg,"text",{"class":"nm",x:X(L)+8,y:y,"text-anchor":"end"},s.n);last=y;}
+    });
+    function pick(i){cur=i;if(i<0){tip.hidden=true;xh.setAttribute("visibility","hidden");dots.forEach(function(d){d[1].setAttribute("r",4.5);});return;}
+      xh.setAttribute("x1",X(i));xh.setAttribute("x2",X(i));xh.setAttribute("visibility","visible");dots.forEach(function(d){d[1].setAttribute("r",d[0]===i?6.5:4.5);});
+      tip.textContent="";el(tip,"b",full(M[i].m)+(i===L&&D.partial?" so far":""));
+      S.forEach(function(s){var q=el(tip,"div"),v=M[i][s.k],c=M[i][s.u+"s"];swatch(q,s.c);q.appendChild(document.createTextNode(s.n+": "+(v==null?"no data":v.toFixed(1)+" km, "+c+" "+s.u+(c===1?"":"s"))));});
+      tip.hidden=false;var k=svg.getBoundingClientRect().width/W,x0=svg.offsetLeft||(innerWidth<=760?10:16),px=x0+X(i)*k,w=tip.offsetWidth;tip.style.left=Math.max(4,px+14+w>box.clientWidth-4?px-14-w:px+14)+"px";}
+    svg.addEventListener("pointermove",function(e){var r=svg.getBoundingClientRect(),x=(e.clientX-r.left)*W/r.width;pick(Math.max(0,Math.min(L,Math.round((x-l-14)/((pw-14)/L)))));});
+    svg.addEventListener("pointerdown",function(e){var r=svg.getBoundingClientRect(),x=(e.clientX-r.left)*W/r.width;pick(Math.max(0,Math.min(L,Math.round((x-l-14)/((pw-14)/L)))));});
+    svg.addEventListener("pointerleave",function(e){if(e.pointerType==="mouse")pick(-1);});
+    svg.addEventListener("focus",function(){if(cur<0&&svg.matches(":focus-visible"))pick(L);});svg.addEventListener("blur",function(){pick(-1);});
+    svg.addEventListener("keydown",function(e){if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();pick(Math.max(0,Math.min(L,(cur<0?L:cur)+(e.key==="ArrowLeft"?-1:1))));}else if(e.key==="Escape")pick(-1);});
+  }
+  $("fitness").hidden=false;$("fit-link").hidden=false;draw();
+  var lw=box.clientWidth,z;addEventListener("resize",function(){clearTimeout(z);z=setTimeout(function(){if(box.clientWidth!==lw){lw=box.clientWidth;tip.hidden=true;cur=-1;draw();}},150);});
+}
+fetch("strava-monthly.json?d="+new Date().toISOString().slice(0,13)).then(function(r){if(!r.ok)throw 0;return r.json();}).then(start).catch(function(){});
 })();
 </script>
 </body>
