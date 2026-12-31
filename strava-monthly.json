@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "partial": true,
  "months": [
   {
@@ -39,8 +39,8 @@
   },
   {
    "m": "2026-12",
-   "ride": 455.6,
-   "rides": 17,
+   "ride": 473.9,
+   "rides": 18,
    "walk": 169.8,
    "walks": 49
   }
